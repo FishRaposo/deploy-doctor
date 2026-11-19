@@ -1,0 +1,8 @@
+package	Bundle artifact	2026-11-19T12:00:01.0000000Z ##[group]Run ./scripts/package.sh
+package	Bundle artifact	2026-11-19T12:00:01.1000000Z ./scripts/package.sh
+package	Bundle artifact	2026-11-19T12:00:01.2000000Z ##[endgroup]
+package	Bundle artifact	2026-11-19T12:00:02.0000000Z Creating release tarball...
+package	Bundle artifact	2026-11-19T12:00:02.5000000Z tar: unrecognized option '--zstd'
+package	Bundle artifact	2026-11-19T12:00:02.6000000Z Try 'tar --help' or 'tar --usage' for more information.
+package	Bundle artifact	2026-11-19T12:00:02.7000000Z ##[error]Process completed with exit code 64.
+package	Post job cleanup	2026-11-19T12:00:03.0000000Z Cleaning up orphan processes

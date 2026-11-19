@@ -1,0 +1,14 @@
+[10:12:01.120] Running build in Washington, D.C., USA (East) – iad1
+[10:12:01.240] Cloning github.com/example/app (Branch: main, Commit: abc1234)
+[10:12:02.002] Cloning completed: 800.456ms
+[10:12:02.340] Running "vercel build"
+[10:12:03.010] Installing dependencies...
+[10:12:20.510] Detected Next.js version: 16.0.1
+[10:12:20.640] Running "npm run build"
+[10:12:22.020]    Creating an optimized production build ...
+[10:12:31.405] Failed to compile.
+[10:12:31.506]
+[10:12:31.607] ./src/components/Chart.tsx:67:17
+[10:12:31.708] Type error: Type '(v: number) => [string, string]' is not assignable to type 'Formatter'.
+[10:12:31.809]
+[10:12:32.010] Error: Command "npm run build" exited with 1

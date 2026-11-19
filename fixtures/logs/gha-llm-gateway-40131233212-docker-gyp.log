@@ -1,0 +1,1574 @@
+build	UNKNOWN STEP	﻿2026-10-24T20:45:45.1487257Z Current runner version: '2.338.0'
+build	UNKNOWN STEP	2026-10-24T20:45:45.1520852Z ##[group]Runner Image Provisioner
+build	UNKNOWN STEP	2026-10-24T20:45:45.1521868Z Hosted Compute Agent
+build	UNKNOWN STEP	2026-10-24T20:45:45.1522884Z Version: 20261021.618
+build	UNKNOWN STEP	2026-10-24T20:45:45.1524219Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+build	UNKNOWN STEP	2026-10-24T20:45:45.1525490Z Build Date: 2026-10-21T00:45:21Z
+build	UNKNOWN STEP	2026-10-24T20:45:45.1526597Z Worker ID: {2632e3ac-1111-4362-8e8e-7cf3220024ce}
+build	UNKNOWN STEP	2026-10-24T20:45:45.1527861Z Region: westus
+build	UNKNOWN STEP	2026-10-24T20:45:45.1528755Z Cloud: Azure
+build	UNKNOWN STEP	2026-10-24T20:45:45.1529952Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:45.1532347Z ##[group]Operating System
+build	UNKNOWN STEP	2026-10-24T20:45:45.1533366Z Ubuntu
+build	UNKNOWN STEP	2026-10-24T20:45:45.1534428Z 26.04.1
+build	UNKNOWN STEP	2026-10-24T20:45:45.1535272Z LTS
+build	UNKNOWN STEP	2026-10-24T20:45:45.1536194Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:45.1536986Z ##[group]Runner Image
+build	UNKNOWN STEP	2026-10-24T20:45:45.1537632Z Image: ubuntu-26.04
+build	UNKNOWN STEP	2026-10-24T20:45:45.1538428Z Version: 20261012.163.1
+build	UNKNOWN STEP	2026-10-24T20:45:45.1540785Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261012.163/images/ubuntu/Ubuntu2604-Readme.md
+build	UNKNOWN STEP	2026-10-24T20:45:45.1543771Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261012.163
+build	UNKNOWN STEP	2026-10-24T20:45:45.1545450Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:45.1547512Z ##[group]GITHUB_TOKEN Permissions
+build	UNKNOWN STEP	2026-10-24T20:45:45.1550417Z Contents: read
+build	UNKNOWN STEP	2026-10-24T20:45:45.1551513Z Metadata: read
+build	UNKNOWN STEP	2026-10-24T20:45:45.1552544Z Packages: read
+build	UNKNOWN STEP	2026-10-24T20:45:45.1553437Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:45.1556112Z Secret source: Actions
+build	UNKNOWN STEP	2026-10-24T20:45:45.1557578Z Cache mode: write
+build	UNKNOWN STEP	2026-10-24T20:45:45.1558863Z Prepare workflow directory
+build	UNKNOWN STEP	2026-10-24T20:45:45.2018967Z Prepare all required actions
+build	UNKNOWN STEP	2026-10-24T20:45:45.2085635Z Getting action download info
+build	UNKNOWN STEP	2026-10-24T20:45:45.5804634Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+build	UNKNOWN STEP	2026-10-24T20:45:45.6969518Z Download action repository 'actions/setup-node@v7' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+build	UNKNOWN STEP	2026-10-24T20:45:46.1875034Z Complete job name: build
+build	UNKNOWN STEP	2026-10-24T20:45:46.2845653Z ##[group]Run actions/checkout@v7
+build	UNKNOWN STEP	2026-10-24T20:45:46.2846540Z with:
+build	UNKNOWN STEP	2026-10-24T20:45:46.2846994Z   repository: FishRaposo/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:45:46.2851085Z   token: ***
+build	UNKNOWN STEP	2026-10-24T20:45:46.2851536Z   ssh-strict: true
+build	UNKNOWN STEP	2026-10-24T20:45:46.2851973Z   ssh-user: git
+build	UNKNOWN STEP	2026-10-24T20:45:46.2852417Z   persist-credentials: true
+build	UNKNOWN STEP	2026-10-24T20:45:46.2852894Z   clean: true
+build	UNKNOWN STEP	2026-10-24T20:45:46.2853327Z   sparse-checkout-cone-mode: true
+build	UNKNOWN STEP	2026-10-24T20:45:46.2853838Z   fetch-depth: 1
+build	UNKNOWN STEP	2026-10-24T20:45:46.2854274Z   fetch-tags: false
+build	UNKNOWN STEP	2026-10-24T20:45:46.2854713Z   show-progress: true
+build	UNKNOWN STEP	2026-10-24T20:45:46.2855148Z   lfs: false
+build	UNKNOWN STEP	2026-10-24T20:45:46.2855550Z   submodules: false
+build	UNKNOWN STEP	2026-10-24T20:45:46.2855991Z   set-safe-directory: true
+build	UNKNOWN STEP	2026-10-24T20:45:46.2856485Z   allow-unsafe-pr-checkout: false
+build	UNKNOWN STEP	2026-10-24T20:45:46.2857346Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.4055889Z Syncing repository: FishRaposo/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:45:46.4058750Z ##[group]Getting Git version info
+build	UNKNOWN STEP	2026-10-24T20:45:46.4060467Z Working directory is '/home/runner/work/llm-gateway/llm-gateway'
+build	UNKNOWN STEP	2026-10-24T20:45:46.4062357Z [command]/usr/bin/git version
+build	UNKNOWN STEP	2026-10-24T20:45:46.4073649Z git version 2.55.0
+build	UNKNOWN STEP	2026-10-24T20:45:46.4098223Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.4111736Z Temporarily overriding HOME='/home/runner/work/_temp/c6a572b8-1231-4d70-b417-84b31f2131a7' before making global git config changes
+build	UNKNOWN STEP	2026-10-24T20:45:46.4114100Z Adding repository directory to the temporary git global config as a safe directory
+build	UNKNOWN STEP	2026-10-24T20:45:46.4117349Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:45:46.4201934Z Deleting the contents of '/home/runner/work/llm-gateway/llm-gateway'
+build	UNKNOWN STEP	2026-10-24T20:45:46.4204815Z ##[group]Determining repository object format
+build	UNKNOWN STEP	2026-10-24T20:45:46.4206776Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.4208137Z ##[group]Initializing the repository
+build	UNKNOWN STEP	2026-10-24T20:45:46.4213370Z [command]/usr/bin/git init /home/runner/work/llm-gateway/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:45:46.4317011Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	UNKNOWN STEP	2026-10-24T20:45:46.4319785Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	UNKNOWN STEP	2026-10-24T20:45:46.4321591Z hint: to use in all of your new repositories, which will suppress this warning,
+build	UNKNOWN STEP	2026-10-24T20:45:46.4323087Z hint: call:
+build	UNKNOWN STEP	2026-10-24T20:45:46.4323945Z hint:
+build	UNKNOWN STEP	2026-10-24T20:45:46.4324916Z hint: 	git config --global init.defaultBranch <name>
+build	UNKNOWN STEP	2026-10-24T20:45:46.4326171Z hint:
+build	UNKNOWN STEP	2026-10-24T20:45:46.4327352Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	UNKNOWN STEP	2026-10-24T20:45:46.4329058Z hint: 'development'. The just-created branch can be renamed via this command:
+build	UNKNOWN STEP	2026-10-24T20:45:46.4330766Z hint:
+build	UNKNOWN STEP	2026-10-24T20:45:46.4331980Z hint: 	git branch -m <name>
+build	UNKNOWN STEP	2026-10-24T20:45:46.4332938Z hint:
+build	UNKNOWN STEP	2026-10-24T20:45:46.4334272Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	UNKNOWN STEP	2026-10-24T20:45:46.4335715Z Initialized empty Git repository in /home/runner/work/llm-gateway/llm-gateway/.git/
+build	UNKNOWN STEP	2026-10-24T20:45:46.4337972Z [command]/usr/bin/git remote add origin https://github.com/FishRaposo/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:45:46.4393017Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.4394586Z ##[group]Disabling automatic garbage collection
+build	UNKNOWN STEP	2026-10-24T20:45:46.4396221Z [command]/usr/bin/git config --local gc.auto 0
+build	UNKNOWN STEP	2026-10-24T20:45:46.4439623Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.4441563Z ##[group]Setting up auth
+build	UNKNOWN STEP	2026-10-24T20:45:46.4442623Z Removing SSH command configuration
+build	UNKNOWN STEP	2026-10-24T20:45:46.4446980Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	UNKNOWN STEP	2026-10-24T20:45:46.4492504Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	UNKNOWN STEP	2026-10-24T20:45:46.4964445Z Removing HTTP extra header
+build	UNKNOWN STEP	2026-10-24T20:45:46.4970713Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	UNKNOWN STEP	2026-10-24T20:45:46.5006313Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	UNKNOWN STEP	2026-10-24T20:45:46.5293924Z Removing includeIf entries pointing to credentials config files
+build	UNKNOWN STEP	2026-10-24T20:45:46.5299981Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	UNKNOWN STEP	2026-10-24T20:45:46.5337262Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	UNKNOWN STEP	2026-10-24T20:45:46.5624869Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	UNKNOWN STEP	2026-10-24T20:45:46.5665613Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path /home/runner/work/_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:45:46.5701419Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:45:46.5738343Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:45:46.5773242Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:45:46.5833618Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.5834635Z ##[group]Fetching the repository
+build	UNKNOWN STEP	2026-10-24T20:45:46.5842094Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +397d5b03a0e24dc03cb0af6a034d5362d8ef3a31:refs/remotes/pull/13/merge
+build	UNKNOWN STEP	2026-10-24T20:45:46.9926465Z From https://github.com/FishRaposo/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:45:46.9928953Z  * [new ref]         397d5b03a0e24dc03cb0af6a034d5362d8ef3a31 -> pull/13/merge
+build	UNKNOWN STEP	2026-10-24T20:45:46.9937292Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.9941075Z ##[group]Determining the checkout info
+build	UNKNOWN STEP	2026-10-24T20:45:46.9943152Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:46.9944696Z [command]/usr/bin/git sparse-checkout disable
+build	UNKNOWN STEP	2026-10-24T20:45:47.0001600Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	UNKNOWN STEP	2026-10-24T20:45:47.0040935Z ##[group]Checking out the ref
+build	UNKNOWN STEP	2026-10-24T20:45:47.0051063Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/13/merge
+build	UNKNOWN STEP	2026-10-24T20:45:47.0192290Z Note: switching to 'refs/remotes/pull/13/merge'.
+build	UNKNOWN STEP	2026-10-24T20:45:47.0193845Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0195314Z You are in 'detached HEAD' state. You can look around, make experimental
+build	UNKNOWN STEP	2026-10-24T20:45:47.0197371Z changes and commit them, and you can discard any commits you make in this
+build	UNKNOWN STEP	2026-10-24T20:45:47.0200064Z state without impacting any branches by switching back to a branch.
+build	UNKNOWN STEP	2026-10-24T20:45:47.0201409Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0202855Z If you want to create a new branch to retain commits you create, you may
+build	UNKNOWN STEP	2026-10-24T20:45:47.0204840Z do so (now or later) by using -c with the switch command. Example:
+build	UNKNOWN STEP	2026-10-24T20:45:47.0206403Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0207482Z   git switch -c <new-branch-name>
+build	UNKNOWN STEP	2026-10-24T20:45:47.0208512Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0209207Z Or undo this operation with:
+build	UNKNOWN STEP	2026-10-24T20:45:47.0210324Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0211041Z   git switch -
+build	UNKNOWN STEP	2026-10-24T20:45:47.0211678Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0212513Z Turn off this advice by setting config variable advice.detachedHead to false
+build	UNKNOWN STEP	2026-10-24T20:45:47.0213746Z 
+build	UNKNOWN STEP	2026-10-24T20:45:47.0215252Z HEAD is now at 397d5b0 Merge 9c0cc9f8e6746ad2140377709504a9b5bb07648c into 552a6b5b6ccd6df5d2d0e4a05828b0c8653b1941
+build	UNKNOWN STEP	2026-10-24T20:45:47.0219949Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:47.0259039Z [command]/usr/bin/git log -1 --format=%H
+build	UNKNOWN STEP	2026-10-24T20:45:47.0290993Z 397d5b03a0e24dc03cb0af6a034d5362d8ef3a31
+build	UNKNOWN STEP	2026-10-24T20:45:47.0855570Z ##[group]Run actions/setup-node@v7
+build	UNKNOWN STEP	2026-10-24T20:45:47.0856852Z with:
+build	UNKNOWN STEP	2026-10-24T20:45:47.0857676Z   node-version: 22
+build	UNKNOWN STEP	2026-10-24T20:45:47.0858542Z   cache: npm
+build	UNKNOWN STEP	2026-10-24T20:45:47.0859712Z   check-latest: false
+build	UNKNOWN STEP	2026-10-24T20:45:47.0869528Z   token: ***
+build	UNKNOWN STEP	2026-10-24T20:45:47.0870457Z   package-manager-cache: true
+build	UNKNOWN STEP	2026-10-24T20:45:47.0871527Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:47.2505000Z Found in cache @ /opt/hostedtoolcache/node/22.23.3/x64
+build	UNKNOWN STEP	2026-10-24T20:45:47.3508228Z ##[group]Environment details
+build	UNKNOWN STEP	2026-10-24T20:45:47.7215293Z node: v22.23.3
+build	UNKNOWN STEP	2026-10-24T20:45:47.7216114Z npm: 10.9.9
+build	UNKNOWN STEP	2026-10-24T20:45:47.7216775Z yarn: 1.22.22
+build	UNKNOWN STEP	2026-10-24T20:45:47.7218058Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:47.7237879Z [command]/opt/hostedtoolcache/node/22.23.3/x64/bin/npm config get cache
+build	UNKNOWN STEP	2026-10-24T20:45:47.8439738Z /home/runner/.npm
+build	UNKNOWN STEP	2026-10-24T20:45:48.1159125Z Cache hit for: node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb
+build	UNKNOWN STEP	2026-10-24T20:45:49.3969557Z Received 29360128 of 51590444 (56.9%), 27.9 MBs/sec
+build	UNKNOWN STEP	2026-10-24T20:45:49.6138205Z Received 51590444 of 51590444 (100.0%), 40.3 MBs/sec
+build	UNKNOWN STEP	2026-10-24T20:45:49.6139690Z Cache Size: ~49 MB (51590444 B)
+build	UNKNOWN STEP	2026-10-24T20:45:49.6178385Z [command]/usr/bin/tar -xf /home/runner/work/_temp/ddedfe89-611b-4d80-8a7c-9abad164f219/cache.tzst -P -C /home/runner/work/llm-gateway/llm-gateway --use-compress-program unzstd
+build	UNKNOWN STEP	2026-10-24T20:45:49.7381468Z Cache restored successfully
+build	UNKNOWN STEP	2026-10-24T20:45:49.7415469Z Cache restored from key: node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb
+build	UNKNOWN STEP	2026-10-24T20:45:49.7640613Z ##[group]Run npm ci
+build	UNKNOWN STEP	2026-10-24T20:45:49.7640966Z ^[[36;1mnpm ci^[[0m
+build	UNKNOWN STEP	2026-10-24T20:45:49.7804932Z shell: /usr/bin/bash -e {0}
+build	UNKNOWN STEP	2026-10-24T20:45:49.7805285Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:45:56.9860687Z 
+build	UNKNOWN STEP	2026-10-24T20:45:56.9869738Z added 252 packages, and audited 253 packages in 7s
+build	UNKNOWN STEP	2026-10-24T20:45:56.9870928Z 
+build	UNKNOWN STEP	2026-10-24T20:45:56.9871602Z 80 packages are looking for funding
+build	UNKNOWN STEP	2026-10-24T20:45:56.9872645Z   run `npm fund` for details
+build	UNKNOWN STEP	2026-10-24T20:45:57.0005553Z 
+build	UNKNOWN STEP	2026-10-24T20:45:57.0006874Z 3 moderate severity vulnerabilities
+build	UNKNOWN STEP	2026-10-24T20:45:57.0008465Z 
+build	UNKNOWN STEP	2026-10-24T20:45:57.0009062Z To address all issues, run:
+build	UNKNOWN STEP	2026-10-24T20:45:57.0010214Z   npm audit fix
+build	UNKNOWN STEP	2026-10-24T20:45:57.0010743Z 
+build	UNKNOWN STEP	2026-10-24T20:45:57.0011217Z Run `npm audit` for details.
+build	UNKNOWN STEP	2026-10-24T20:45:57.0443265Z ##[group]Run npx tsc
+build	UNKNOWN STEP	2026-10-24T20:45:57.0443567Z ^[[36;1mnpx tsc^[[0m
+build	UNKNOWN STEP	2026-10-24T20:45:57.0507243Z shell: /usr/bin/bash -e {0}
+build	UNKNOWN STEP	2026-10-24T20:45:57.0507546Z ##[endgroup]
+build	UNKNOWN STEP	2026-10-24T20:46:00.5891893Z Post job cleanup.
+build	UNKNOWN STEP	2026-10-24T20:46:00.7132889Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb, not saving cache.
+build	UNKNOWN STEP	2026-10-24T20:46:00.7322800Z Post job cleanup.
+build	UNKNOWN STEP	2026-10-24T20:46:00.8272725Z [command]/usr/bin/git version
+build	UNKNOWN STEP	2026-10-24T20:46:00.8321779Z git version 2.55.0
+build	UNKNOWN STEP	2026-10-24T20:46:00.8361343Z Temporarily overriding HOME='/home/runner/work/_temp/2f2cbb4e-1be2-4d87-a403-b8697ff780dd' before making global git config changes
+build	UNKNOWN STEP	2026-10-24T20:46:00.8363422Z Adding repository directory to the temporary git global config as a safe directory
+build	UNKNOWN STEP	2026-10-24T20:46:00.8367041Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+build	UNKNOWN STEP	2026-10-24T20:46:00.8411133Z Removing SSH command configuration
+build	UNKNOWN STEP	2026-10-24T20:46:00.8418415Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	UNKNOWN STEP	2026-10-24T20:46:00.8464973Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	UNKNOWN STEP	2026-10-24T20:46:00.8780462Z Removing HTTP extra header
+build	UNKNOWN STEP	2026-10-24T20:46:00.8784801Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	UNKNOWN STEP	2026-10-24T20:46:00.8831088Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	UNKNOWN STEP	2026-10-24T20:46:00.9158262Z Removing includeIf entries pointing to credentials config files
+build	UNKNOWN STEP	2026-10-24T20:46:00.9159803Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	UNKNOWN STEP	2026-10-24T20:46:00.9189236Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9190646Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9191576Z includeif.gitdir:/github/workspace/.git.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9192371Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9198344Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9223080Z /home/runner/work/_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9234382Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-27423698\-2ff5\-4b16\-bf37\-190de95ab711\.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9272698Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9304102Z /home/runner/work/_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9314228Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-27423698\-2ff5\-4b16\-bf37\-190de95ab711\.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9348124Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9373380Z /github/runner_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9384008Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-27423698\-2ff5\-4b16\-bf37\-190de95ab711\.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9497441Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	UNKNOWN STEP	2026-10-24T20:46:00.9522478Z /github/runner_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9530941Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-27423698\-2ff5\-4b16\-bf37\-190de95ab711\.config
+build	UNKNOWN STEP	2026-10-24T20:46:00.9566216Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	UNKNOWN STEP	2026-10-24T20:46:00.9847486Z Removing credentials config '/home/runner/work/_temp/git-credentials-27423698-2ff5-4b16-bf37-190de95ab711.config'
+build	UNKNOWN STEP	2026-10-24T20:46:01.0047693Z Cleaning up orphan processes
+docker-build	UNKNOWN STEP	﻿2026-10-24T20:45:44.3602509Z Current runner version: '2.338.0'
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3621891Z ##[group]Runner Image Provisioner
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3622493Z Hosted Compute Agent
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3622860Z Version: 20261021.618
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3623232Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3623693Z Build Date: 2026-10-21T00:45:21Z
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3624126Z Worker ID: {d31e612d-5732-4a15-8657-2e7ac379a0e8}
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3624734Z Region: southcentralus
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3625093Z Cloud: Azure
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3625421Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3626259Z ##[group]Operating System
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3626649Z Ubuntu
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3626955Z 26.04.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3627314Z LTS
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3627626Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3627977Z ##[group]Runner Image
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3628390Z Image: ubuntu-26.04
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3628751Z Version: 20261012.163.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3629519Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261012.163/images/ubuntu/Ubuntu2604-Readme.md
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3630419Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261012.163
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3631020Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3631770Z ##[group]GITHUB_TOKEN Permissions
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3633024Z Contents: read
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3633359Z Metadata: read
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3633794Z Packages: read
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3634134Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3635622Z Secret source: Actions
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3636184Z Cache mode: write
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3636627Z Prepare workflow directory
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3929061Z Prepare all required actions
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.3968868Z Getting action download info
+docker-build	UNKNOWN STEP	2026-10-24T20:45:44.6157209Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.0630367Z Complete job name: docker-build
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1723162Z ##[group]Run actions/checkout@v7
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1723691Z with:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1723955Z   repository: FishRaposo/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1726386Z   token: ***
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1726637Z   ssh-strict: true
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1726896Z   ssh-user: git
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1727164Z   persist-credentials: true
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1727448Z   clean: true
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1727717Z   sparse-checkout-cone-mode: true
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1728021Z   fetch-depth: 1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1728275Z   fetch-tags: false
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1728540Z   show-progress: true
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1728802Z   lfs: false
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1729047Z   submodules: false
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1729545Z   set-safe-directory: true
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1729844Z   allow-unsafe-pr-checkout: false
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.1730246Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2448449Z Syncing repository: FishRaposo/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2449980Z ##[group]Getting Git version info
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2450769Z Working directory is '/home/runner/work/llm-gateway/llm-gateway'
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2451787Z [command]/usr/bin/git version
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2452456Z git version 2.55.0
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2474996Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2481269Z Temporarily overriding HOME='/home/runner/work/_temp/435cd0b8-6144-4b5d-b8e3-f97f4a2a514a' before making global git config changes
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2482338Z Adding repository directory to the temporary git global config as a safe directory
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2482989Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2868016Z Deleting the contents of '/home/runner/work/llm-gateway/llm-gateway'
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2869315Z ##[group]Determining repository object format
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2871069Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2871478Z ##[group]Initializing the repository
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.2875976Z [command]/usr/bin/git init /home/runner/work/llm-gateway/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3990941Z hint: Using 'master' as the name for the initial branch. This default branch name
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3992030Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3993234Z hint: to use in all of your new repositories, which will suppress this warning,
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3993987Z hint: call:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3994449Z hint:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3995090Z hint: 	git config --global init.defaultBranch <name>
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3995755Z hint:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3996261Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3997202Z hint: 'development'. The just-created branch can be renamed via this command:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3997692Z hint:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3998023Z hint: 	git branch -m <name>
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3998373Z hint:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3998807Z hint: Disable this message with "git config set advice.defaultBranchName false"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.3999561Z Initialized empty Git repository in /home/runner/work/llm-gateway/llm-gateway/.git/
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4003542Z [command]/usr/bin/git remote add origin https://github.com/FishRaposo/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4766170Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4766952Z ##[group]Disabling automatic garbage collection
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4770023Z [command]/usr/bin/git config --local gc.auto 0
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4957287Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4957788Z ##[group]Setting up auth
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4958307Z Removing SSH command configuration
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4963349Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.4994955Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5322016Z Removing HTTP extra header
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5326645Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5356753Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5582736Z Removing includeIf entries pointing to credentials config files
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5587866Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5617147Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5851529Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5885810Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path /home/runner/work/_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5913346Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5943185Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5970045Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5997872Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.5998310Z ##[group]Fetching the repository
+docker-build	UNKNOWN STEP	2026-10-24T20:45:45.6002857Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +397d5b03a0e24dc03cb0af6a034d5362d8ef3a31:refs/remotes/pull/13/merge
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1201974Z From https://github.com/FishRaposo/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1203261Z  * [new ref]         397d5b03a0e24dc03cb0af6a034d5362d8ef3a31 -> pull/13/merge
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1219694Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1220839Z ##[group]Determining the checkout info
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1221746Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1222239Z [command]/usr/bin/git sparse-checkout disable
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1259838Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1290349Z ##[group]Checking out the ref
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1293458Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/13/merge
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1399367Z Note: switching to 'refs/remotes/pull/13/merge'.
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1400368Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1401390Z You are in 'detached HEAD' state. You can look around, make experimental
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1402607Z changes and commit them, and you can discard any commits you make in this
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1403770Z state without impacting any branches by switching back to a branch.
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1404563Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1405207Z If you want to create a new branch to retain commits you create, you may
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1406306Z do so (now or later) by using -c with the switch command. Example:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1406948Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1407178Z   git switch -c <new-branch-name>
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1407613Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1407839Z Or undo this operation with:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1408221Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1408411Z   git switch -
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1408714Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1409303Z Turn off this advice by setting config variable advice.detachedHead to false
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1410111Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1411033Z HEAD is now at 397d5b0 Merge 9c0cc9f8e6746ad2140377709504a9b5bb07648c into 552a6b5b6ccd6df5d2d0e4a05828b0c8653b1941
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1413562Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1447569Z [command]/usr/bin/git log -1 --format=%H
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1470481Z 397d5b03a0e24dc03cb0af6a034d5362d8ef3a31
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1714215Z ##[group]Run docker build .
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1715158Z ^[[36;1mdocker build .^[[0m
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1848695Z shell: /usr/bin/bash -e {0}
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.1849383Z ##[endgroup]
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6661984Z #0 building with "default" instance using docker driver
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6662957Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6663458Z #1 [internal] load build definition from Dockerfile
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6664421Z #1 transferring dockerfile: 439B done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6665346Z #1 DONE 0.0s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6665650Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.6666079Z #2 [internal] load metadata for docker.io/library/node:22-slim
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.8331959Z #2 ...
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.8332409Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.8332785Z #3 [auth] library/node:pull token for registry-1.docker.io
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.8333468Z #3 DONE 0.0s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.9830782Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:46.9831502Z #2 [internal] load metadata for docker.io/library/node:22-slim
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.2668486Z #2 DONE 0.8s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3699466Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3699905Z #4 [internal] load .dockerignore
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3700370Z #4 transferring context: 2B done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3700892Z #4 DONE 0.0s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3704030Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3705327Z #5 [internal] load build context
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3705757Z #5 transferring context: 359.00kB done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3705959Z #5 DONE 0.0s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3706050Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3706440Z #6 [builder 1/6] FROM docker.io/library/node:22-slim@sha256:de170b39439eb0e5a3444ad7d60b015614a381e10fecae2e30ec9e735122f38d
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3707241Z #6 resolve docker.io/library/node:22-slim@sha256:de170b39439eb0e5a3444ad7d60b015614a381e10fecae2e30ec9e735122f38d 0.0s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.3707988Z #6 sha256:9d58805976c12f11013d188c510c3520e3f061c1b311d4905afe5865aa496e63 449B / 449B 0.1s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.4812264Z #6 sha256:696628b66b50a8ea2d374542f47107bc19fb3fd29825211da5c68b74a1b01555 1.71MB / 1.71MB 0.2s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.4813182Z #6 sha256:ba8be34911c2eabcd63c9da67f2e8887ddf912df62c1223ca377ef9e9655cfba 0B / 49.89MB 0.2s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.4813764Z #6 sha256:b43ad0aedb87ae13912d52799d0d5552c146dced05197a7fa83b117cb3308906 3.31kB / 3.31kB 0.1s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.6182035Z #6 sha256:ba8be34911c2eabcd63c9da67f2e8887ddf912df62c1223ca377ef9e9655cfba 20.97MB / 49.89MB 0.3s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.6183201Z #6 sha256:11422d7ca1a44390a32bd8d8d9dc5946b4d053b3bbd9507d682e35584ba84a26 0B / 28.25MB 0.2s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.7683345Z #6 sha256:ba8be34911c2eabcd63c9da67f2e8887ddf912df62c1223ca377ef9e9655cfba 49.89MB / 49.89MB 0.5s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:47.7683984Z #6 sha256:11422d7ca1a44390a32bd8d8d9dc5946b4d053b3bbd9507d682e35584ba84a26 28.25MB / 28.25MB 0.3s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.0251646Z #6 sha256:11422d7ca1a44390a32bd8d8d9dc5946b4d053b3bbd9507d682e35584ba84a26 28.25MB / 28.25MB 0.5s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.1783746Z #6 sha256:ba8be34911c2eabcd63c9da67f2e8887ddf912df62c1223ca377ef9e9655cfba 49.89MB / 49.89MB 0.7s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.1784560Z #6 extracting sha256:11422d7ca1a44390a32bd8d8d9dc5946b4d053b3bbd9507d682e35584ba84a26
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.5197898Z #6 extracting sha256:11422d7ca1a44390a32bd8d8d9dc5946b4d053b3bbd9507d682e35584ba84a26 0.5s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.5198910Z #6 DONE 1.2s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.6765116Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.6766388Z #6 [builder 1/6] FROM docker.io/library/node:22-slim@sha256:de170b39439eb0e5a3444ad7d60b015614a381e10fecae2e30ec9e735122f38d
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.6767241Z #6 extracting sha256:b43ad0aedb87ae13912d52799d0d5552c146dced05197a7fa83b117cb3308906 done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:48.6767712Z #6 extracting sha256:ba8be34911c2eabcd63c9da67f2e8887ddf912df62c1223ca377ef9e9655cfba
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.1873460Z #6 extracting sha256:ba8be34911c2eabcd63c9da67f2e8887ddf912df62c1223ca377ef9e9655cfba 0.7s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.1873922Z #6 DONE 1.9s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3688854Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3689431Z #6 [builder 1/6] FROM docker.io/library/node:22-slim@sha256:de170b39439eb0e5a3444ad7d60b015614a381e10fecae2e30ec9e735122f38d
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3690213Z #6 extracting sha256:696628b66b50a8ea2d374542f47107bc19fb3fd29825211da5c68b74a1b01555 0.0s done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3690557Z #6 extracting sha256:9d58805976c12f11013d188c510c3520e3f061c1b311d4905afe5865aa496e63 done
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3690820Z #6 DONE 1.9s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3690894Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:49.3690953Z #7 [builder 2/6] WORKDIR /app
+docker-build	UNKNOWN STEP	2026-10-24T20:45:54.4856015Z #7 DONE 5.3s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:54.6709573Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:54.6710343Z #8 [builder 3/6] COPY package.json package-lock.json tsconfig.json ./
+docker-build	UNKNOWN STEP	2026-10-24T20:45:54.6710751Z #8 DONE 0.0s
+docker-build	UNKNOWN STEP	2026-10-24T20:45:54.6710872Z 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:54.6710963Z #9 [builder 4/6] RUN npm ci
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.3758219Z #9 2.855 npm error code 1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.3758670Z #9 2.855 npm error path /app/node_modules/better-sqlite3
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.3758983Z #9 2.855 npm error command failed
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.3759567Z #9 2.855 npm error command sh -c node-gyp rebuild
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5266902Z #9 2.855 npm error gyp info it worked if it ends with ok
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5267290Z #9 2.855 npm error gyp info using node-gyp@11.5.0
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5267592Z #9 2.855 npm error gyp info using node@22.23.4 | linux | x64
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5267941Z #9 2.855 npm error gyp ERR! find Python 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5268354Z #9 2.855 npm error gyp ERR! find Python Python is not set from command line or npm configuration
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5268922Z #9 2.855 npm error gyp ERR! find Python Python is not set from environment variable PYTHON
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5269350Z #9 2.855 npm error gyp ERR! find Python checking if "python3" can be used
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5269742Z #9 2.855 npm error gyp ERR! find Python - executable path is ""
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5270078Z #9 2.855 npm error gyp ERR! find Python - "" could not be run
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5270415Z #9 2.855 npm error gyp ERR! find Python checking if "python" can be used
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5270779Z #9 2.855 npm error gyp ERR! find Python - executable path is ""
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5271125Z #9 2.855 npm error gyp ERR! find Python - "" could not be run
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5271410Z #9 2.855 npm error gyp ERR! find Python 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5271750Z #9 2.855 npm error gyp ERR! find Python **********************************************************
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5272706Z #9 2.855 npm error gyp ERR! find Python You need to install the latest version of Python.
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5273221Z #9 2.855 npm error gyp ERR! find Python Node-gyp should be able to find and use Python. If not,
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5273721Z #9 2.855 npm error gyp ERR! find Python you can try one of the following options:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5274178Z #9 2.855 npm error gyp ERR! find Python - Use the switch --python="/path/to/pythonexecutable"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5274903Z #9 2.855 npm error gyp ERR! find Python (accepted by both node-gyp and npm)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5275300Z #9 2.855 npm error gyp ERR! find Python - Set the environment variable PYTHON
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5275709Z #9 2.855 npm error gyp ERR! find Python - Set the npm configuration variable python:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5283632Z #9 2.855 npm error gyp ERR! find Python npm config set python "/path/to/pythonexecutable"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5300773Z #9 2.855 npm error gyp ERR! find Python For more information consult the documentation at:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5301353Z #9 2.855 npm error gyp ERR! find Python https://github.com/nodejs/node-gyp#installation
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5301838Z #9 2.855 npm error gyp ERR! find Python **********************************************************
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5302179Z #9 2.855 npm error gyp ERR! find Python 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5302423Z #9 2.855 npm error gyp ERR! configure error 
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5302784Z #9 2.855 npm error gyp ERR! stack Error: Could not find any Python installation to use
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5303403Z #9 2.855 npm error gyp ERR! stack at PythonFinder.fail (/usr/local/lib/node_modules/npm/node_modules/node-gyp/lib/find-python.js:306:11)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5304773Z #9 2.855 npm error gyp ERR! stack at PythonFinder.findPython (/usr/local/lib/node_modules/npm/node_modules/node-gyp/lib/find-python.js:164:17)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5305383Z #9 2.855 npm error gyp ERR! stack at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5305914Z #9 2.855 npm error gyp ERR! stack at async configure (/usr/local/lib/node_modules/npm/node_modules/node-gyp/lib/configure.js:27:18)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5306364Z #9 2.855 npm error gyp ERR! stack at async run (/usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js:81:18)
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5306737Z #9 2.855 npm error gyp ERR! System Linux 7.0.0-1017-azure
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5307208Z #9 2.855 npm error gyp ERR! command "/usr/local/bin/node" "/usr/local/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "rebuild"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5307641Z #9 2.855 npm error gyp ERR! cwd /app/node_modules/better-sqlite3
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5307868Z #9 2.855 npm error gyp ERR! node -v v22.23.4
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5308074Z #9 2.855 npm error gyp ERR! node-gyp -v v11.5.0
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5415498Z #9 2.855 npm error gyp ERR! not ok
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5415820Z #9 2.856 npm notice
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5416092Z #9 2.856 npm notice New major version of npm available! 10.9.9 -> 12.2.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5416461Z #9 2.856 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5416776Z #9 2.856 npm notice To update run: npm install -g npm@12.2.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5416981Z #9 2.856 npm notice
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.5417274Z #9 2.856 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-10-24T20_45_54_682Z-debug-0.log
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8818362Z #9 ERROR: process "/bin/sh -c npm ci" did not complete successfully: exit code: 1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8990858Z ------
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8991146Z  > [builder 4/6] RUN npm ci:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8991395Z 2.855 npm error gyp ERR! cwd /app/node_modules/better-sqlite3
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8991609Z 2.855 npm error gyp ERR! node -v v22.23.4
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8991802Z 2.855 npm error gyp ERR! node-gyp -v v11.5.0
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8991981Z 2.855 npm error gyp ERR! not ok
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8992121Z 2.856 npm notice
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8992290Z 2.856 npm notice New major version of npm available! 10.9.9 -> 12.2.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8992816Z 2.856 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8993071Z 2.856 npm notice To update run: npm install -g npm@12.2.1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8993244Z 2.856 npm notice
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8993484Z 2.856 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-10-24T20_45_54_682Z-debug-0.log
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8993865Z ------
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8999772Z Dockerfile:5
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.8999998Z --------------------
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9000203Z    3 |     WORKDIR /app
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9000454Z    4 |     COPY package.json package-lock.json tsconfig.json ./
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9000767Z    5 | >>> RUN npm ci
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9000914Z    6 |     COPY src/ ./src/
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9001072Z    7 |     RUN npm run build
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9001217Z --------------------
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9001579Z ERROR: failed to build: failed to solve: process "/bin/sh -c npm ci" did not complete successfully: exit code: 1
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9065625Z ##[error]Process completed with exit code 1.
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9159510Z Post job cleanup.
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9736458Z [command]/usr/bin/git version
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9772765Z git version 2.55.0
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9795798Z Temporarily overriding HOME='/home/runner/work/_temp/c1fabb5c-2b0b-44a6-b954-27feb182525f' before making global git config changes
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9796571Z Adding repository directory to the temporary git global config as a safe directory
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9799770Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9832482Z Removing SSH command configuration
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9837262Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+docker-build	UNKNOWN STEP	2026-10-24T20:45:57.9871809Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0137371Z Removing HTTP extra header
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0141421Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0177435Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0422076Z Removing includeIf entries pointing to credentials config files
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0427994Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0452716Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0453228Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0453602Z includeif.gitdir:/github/workspace/.git.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0453973Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0459493Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0480080Z /home/runner/work/_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0487451Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-050b1314\-c659\-49a3\-9b74\-05710c19e2b7\.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0518204Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0538339Z /home/runner/work/_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0546431Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-050b1314\-c659\-49a3\-9b74\-05710c19e2b7\.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0573535Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0592395Z /github/runner_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0598812Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-050b1314\-c659\-49a3\-9b74\-05710c19e2b7\.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0626500Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0646962Z /github/runner_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0651318Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-050b1314\-c659\-49a3\-9b74\-05710c19e2b7\.config
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0678574Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.0889672Z Removing credentials config '/home/runner/work/_temp/git-credentials-050b1314-c659-49a3-9b74-05710c19e2b7.config'
+docker-build	UNKNOWN STEP	2026-10-24T20:45:58.1026085Z Cleaning up orphan processes
+lint	UNKNOWN STEP	﻿2026-10-24T20:45:44.2765125Z Current runner version: '2.338.0'
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2784102Z ##[group]Runner Image Provisioner
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2784730Z Hosted Compute Agent
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2785137Z Version: 20261021.618
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2785515Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2785989Z Build Date: 2026-10-21T00:45:21Z
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2786431Z Worker ID: {a90808b0-08ed-45e4-b729-6f1e545a864d}
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2786878Z Region: centralus
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2787265Z Cloud: Azure
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2787594Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2788430Z ##[group]Operating System
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2788799Z Ubuntu
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2789109Z 26.04.1
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2789498Z LTS
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2789814Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2790174Z ##[group]Runner Image
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2790774Z Image: ubuntu-26.04
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2791113Z Version: 20261012.163.1
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2791961Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261012.163/images/ubuntu/Ubuntu2604-Readme.md
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2792843Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261012.163
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2793445Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2794200Z ##[group]GITHUB_TOKEN Permissions
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2795484Z Contents: read
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2795842Z Metadata: read
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2796254Z Packages: read
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2796599Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2798016Z Secret source: Actions
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2798591Z Cache mode: write
+lint	UNKNOWN STEP	2026-10-24T20:45:44.2799056Z Prepare workflow directory
+lint	UNKNOWN STEP	2026-10-24T20:45:44.3013445Z Prepare all required actions
+lint	UNKNOWN STEP	2026-10-24T20:45:44.3045533Z Getting action download info
+lint	UNKNOWN STEP	2026-10-24T20:45:44.5125991Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+lint	UNKNOWN STEP	2026-10-24T20:45:44.6013419Z Download action repository 'actions/setup-node@v7' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+lint	UNKNOWN STEP	2026-10-24T20:45:45.1763310Z Complete job name: lint
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2284468Z ##[group]Run actions/checkout@v7
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2284888Z with:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2285149Z   repository: FishRaposo/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2287223Z   token: ***
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2287538Z   ssh-strict: true
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2287903Z   ssh-user: git
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2288302Z   persist-credentials: true
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2288716Z   clean: true
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2289097Z   sparse-checkout-cone-mode: true
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2289422Z   fetch-depth: 1
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2289671Z   fetch-tags: false
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2289927Z   show-progress: true
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2290179Z   lfs: false
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2290585Z   submodules: false
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2290844Z   set-safe-directory: true
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2291136Z   allow-unsafe-pr-checkout: false
+lint	UNKNOWN STEP	2026-10-24T20:45:45.2291574Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3007834Z Syncing repository: FishRaposo/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3009277Z ##[group]Getting Git version info
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3010015Z Working directory is '/home/runner/work/llm-gateway/llm-gateway'
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3011053Z [command]/usr/bin/git version
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3043051Z git version 2.55.0
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3111454Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3115062Z Temporarily overriding HOME='/home/runner/work/_temp/6bfbf25f-3bcb-43e2-a005-a6e9e7a6af0f' before making global git config changes
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3115807Z Adding repository directory to the temporary git global config as a safe directory
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3116446Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3147415Z Deleting the contents of '/home/runner/work/llm-gateway/llm-gateway'
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3154141Z ##[group]Determining repository object format
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3154850Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3155377Z ##[group]Initializing the repository
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3156964Z [command]/usr/bin/git init /home/runner/work/llm-gateway/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3259076Z hint: Using 'master' as the name for the initial branch. This default branch name
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3262807Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3263830Z hint: to use in all of your new repositories, which will suppress this warning,
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3264591Z hint: call:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3265104Z hint:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3267326Z hint: 	git config --global init.defaultBranch <name>
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3268045Z hint:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3268698Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3269625Z hint: 'development'. The just-created branch can be renamed via this command:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3270523Z hint:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3271005Z hint: 	git branch -m <name>
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3271521Z hint:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3272179Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3273338Z Initialized empty Git repository in /home/runner/work/llm-gateway/llm-gateway/.git/
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3277252Z [command]/usr/bin/git remote add origin https://github.com/FishRaposo/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3342442Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3345369Z ##[group]Disabling automatic garbage collection
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3346260Z [command]/usr/bin/git config --local gc.auto 0
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3350547Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3351506Z ##[group]Setting up auth
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3352176Z Removing SSH command configuration
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3358582Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3391663Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3758564Z Removing HTTP extra header
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3763031Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lint	UNKNOWN STEP	2026-10-24T20:45:45.3791021Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4010953Z Removing includeIf entries pointing to credentials config files
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4015062Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4043666Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4269461Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4303531Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path /home/runner/work/_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4330222Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4387182Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4413229Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4479591Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4480245Z ##[group]Fetching the repository
+lint	UNKNOWN STEP	2026-10-24T20:45:45.4484307Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +397d5b03a0e24dc03cb0af6a034d5362d8ef3a31:refs/remotes/pull/13/merge
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9425383Z From https://github.com/FishRaposo/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9426907Z  * [new ref]         397d5b03a0e24dc03cb0af6a034d5362d8ef3a31 -> pull/13/merge
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9442399Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9443272Z ##[group]Determining the checkout info
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9444328Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9444892Z [command]/usr/bin/git sparse-checkout disable
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9570064Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9653188Z ##[group]Checking out the ref
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9656168Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/13/merge
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9850017Z Note: switching to 'refs/remotes/pull/13/merge'.
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9850915Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9851519Z You are in 'detached HEAD' state. You can look around, make experimental
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9853021Z changes and commit them, and you can discard any commits you make in this
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9854376Z state without impacting any branches by switching back to a branch.
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9855142Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9855623Z If you want to create a new branch to retain commits you create, you may
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9856779Z do so (now or later) by using -c with the switch command. Example:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9857515Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9857757Z   git switch -c <new-branch-name>
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9858127Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9858408Z Or undo this operation with:
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9858751Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9858987Z   git switch -
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9859307Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9859820Z Turn off this advice by setting config variable advice.detachedHead to false
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9860880Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9861918Z HEAD is now at 397d5b0 Merge 9c0cc9f8e6746ad2140377709504a9b5bb07648c into 552a6b5b6ccd6df5d2d0e4a05828b0c8653b1941
+lint	UNKNOWN STEP	2026-10-24T20:45:45.9864966Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0076961Z [command]/usr/bin/git log -1 --format=%H
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0100419Z 397d5b03a0e24dc03cb0af6a034d5362d8ef3a31
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0557748Z ##[group]Run actions/setup-node@v7
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0558364Z with:
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0558787Z   node-version: 22
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0559220Z   cache: npm
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0559633Z   check-latest: false
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0565058Z   token: ***
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0565506Z   package-manager-cache: true
+lint	UNKNOWN STEP	2026-10-24T20:45:46.0566056Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:46.1470266Z Found in cache @ /opt/hostedtoolcache/node/22.23.3/x64
+lint	UNKNOWN STEP	2026-10-24T20:45:46.2117756Z ##[group]Environment details
+lint	UNKNOWN STEP	2026-10-24T20:45:46.4505387Z node: v22.23.3
+lint	UNKNOWN STEP	2026-10-24T20:45:46.4506017Z npm: 10.9.9
+lint	UNKNOWN STEP	2026-10-24T20:45:46.4506267Z yarn: 1.22.22
+lint	UNKNOWN STEP	2026-10-24T20:45:46.4507164Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:46.4517417Z [command]/opt/hostedtoolcache/node/22.23.3/x64/bin/npm config get cache
+lint	UNKNOWN STEP	2026-10-24T20:45:46.5276230Z /home/runner/.npm
+lint	UNKNOWN STEP	2026-10-24T20:45:46.6591053Z Cache hit for: node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb
+lint	UNKNOWN STEP	2026-10-24T20:45:47.4424379Z Received 51590444 of 51590444 (100.0%), 78.7 MBs/sec
+lint	UNKNOWN STEP	2026-10-24T20:45:47.4424906Z Cache Size: ~49 MB (51590444 B)
+lint	UNKNOWN STEP	2026-10-24T20:45:47.4447419Z [command]/usr/bin/tar -xf /home/runner/work/_temp/b2a9755d-e97c-4ede-806d-34ea5e1628bd/cache.tzst -P -C /home/runner/work/llm-gateway/llm-gateway --use-compress-program unzstd
+lint	UNKNOWN STEP	2026-10-24T20:45:47.5338416Z Cache restored successfully
+lint	UNKNOWN STEP	2026-10-24T20:45:47.5385984Z Cache restored from key: node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb
+lint	UNKNOWN STEP	2026-10-24T20:45:47.5855833Z ##[group]Run npm ci
+lint	UNKNOWN STEP	2026-10-24T20:45:47.5856161Z ^[[36;1mnpm ci^[[0m
+lint	UNKNOWN STEP	2026-10-24T20:45:47.6126530Z shell: /usr/bin/bash -e {0}
+lint	UNKNOWN STEP	2026-10-24T20:45:47.6126744Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2301535Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2306835Z added 252 packages, and audited 253 packages in 5s
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2307147Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2307274Z 80 packages are looking for funding
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2307473Z   run `npm fund` for details
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2388389Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2391448Z 3 moderate severity vulnerabilities
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2391881Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2392187Z To address all issues, run:
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2393117Z   npm audit fix
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2393284Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2393444Z Run `npm audit` for details.
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2749242Z ##[group]Run npm run lint
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2749439Z ^[[36;1mnpm run lint^[[0m
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2801941Z shell: /usr/bin/bash -e {0}
+lint	UNKNOWN STEP	2026-10-24T20:45:52.2802098Z ##[endgroup]
+lint	UNKNOWN STEP	2026-10-24T20:45:52.3457529Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:52.3458166Z > llm-gateway@1.1.0 lint
+lint	UNKNOWN STEP	2026-10-24T20:45:52.3458446Z > tsc --noEmit && eslint .
+lint	UNKNOWN STEP	2026-10-24T20:45:52.3458545Z 
+lint	UNKNOWN STEP	2026-10-24T20:45:55.0471832Z Post job cleanup.
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1242360Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb, not saving cache.
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1358011Z Post job cleanup.
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1942989Z [command]/usr/bin/git version
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1960215Z git version 2.55.0
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1984625Z Temporarily overriding HOME='/home/runner/work/_temp/3f47bf0e-b7cd-49bd-a023-e991b841fde5' before making global git config changes
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1985403Z Adding repository directory to the temporary git global config as a safe directory
+lint	UNKNOWN STEP	2026-10-24T20:45:55.1987677Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2018577Z Removing SSH command configuration
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2023129Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2054372Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2295289Z Removing HTTP extra header
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2299839Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2332600Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2581719Z Removing includeIf entries pointing to credentials config files
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2587748Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2611206Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2611807Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2612150Z includeif.gitdir:/github/workspace/.git.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2612396Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2617723Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2638117Z /home/runner/work/_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2646294Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-85c3251a\-7852\-4cfa\-a9fa\-990fd72504d3\.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2682095Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2702356Z /home/runner/work/_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2710202Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-85c3251a\-7852\-4cfa\-a9fa\-990fd72504d3\.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2737596Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2757134Z /github/runner_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2762589Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-85c3251a\-7852\-4cfa\-a9fa\-990fd72504d3\.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2790790Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2810913Z /github/runner_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2814798Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-85c3251a\-7852\-4cfa\-a9fa\-990fd72504d3\.config
+lint	UNKNOWN STEP	2026-10-24T20:45:55.2842648Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lint	UNKNOWN STEP	2026-10-24T20:45:55.3058098Z Removing credentials config '/home/runner/work/_temp/git-credentials-85c3251a-7852-4cfa-a9fa-990fd72504d3.config'
+lint	UNKNOWN STEP	2026-10-24T20:45:55.3210966Z Cleaning up orphan processes
+test	UNKNOWN STEP	﻿2026-10-24T20:45:44.4724862Z Current runner version: '2.338.0'
+test	UNKNOWN STEP	2026-10-24T20:45:44.4746342Z ##[group]Runner Image Provisioner
+test	UNKNOWN STEP	2026-10-24T20:45:44.4747122Z Hosted Compute Agent
+test	UNKNOWN STEP	2026-10-24T20:45:44.4747577Z Version: 20261021.618
+test	UNKNOWN STEP	2026-10-24T20:45:44.4748061Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+test	UNKNOWN STEP	2026-10-24T20:45:44.4748703Z Build Date: 2026-10-21T00:45:21Z
+test	UNKNOWN STEP	2026-10-24T20:45:44.4749674Z Worker ID: {e92a5004-4558-4c67-bbc9-ddb9799c53fe}
+test	UNKNOWN STEP	2026-10-24T20:45:44.4750266Z Region: centralus
+test	UNKNOWN STEP	2026-10-24T20:45:44.4750703Z Cloud: Azure
+test	UNKNOWN STEP	2026-10-24T20:45:44.4751118Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:44.4752304Z ##[group]Operating System
+test	UNKNOWN STEP	2026-10-24T20:45:44.4752879Z Ubuntu
+test	UNKNOWN STEP	2026-10-24T20:45:44.4753292Z 26.04.1
+test	UNKNOWN STEP	2026-10-24T20:45:44.4753709Z LTS
+test	UNKNOWN STEP	2026-10-24T20:45:44.4754116Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:44.4754591Z ##[group]Runner Image
+test	UNKNOWN STEP	2026-10-24T20:45:44.4755067Z Image: ubuntu-26.04
+test	UNKNOWN STEP	2026-10-24T20:45:44.4755513Z Version: 20261012.163.1
+test	UNKNOWN STEP	2026-10-24T20:45:44.4756530Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261012.163/images/ubuntu/Ubuntu2604-Readme.md
+test	UNKNOWN STEP	2026-10-24T20:45:44.4757755Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261012.163
+test	UNKNOWN STEP	2026-10-24T20:45:44.4758501Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:44.4759731Z ##[group]GITHUB_TOKEN Permissions
+test	UNKNOWN STEP	2026-10-24T20:45:44.4761550Z Contents: read
+test	UNKNOWN STEP	2026-10-24T20:45:44.4762013Z Metadata: read
+test	UNKNOWN STEP	2026-10-24T20:45:44.4762495Z Packages: read
+test	UNKNOWN STEP	2026-10-24T20:45:44.4762929Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:44.4764553Z Secret source: Actions
+test	UNKNOWN STEP	2026-10-24T20:45:44.4765270Z Cache mode: write
+test	UNKNOWN STEP	2026-10-24T20:45:44.4765851Z Prepare workflow directory
+test	UNKNOWN STEP	2026-10-24T20:45:44.5090443Z Prepare all required actions
+test	UNKNOWN STEP	2026-10-24T20:45:44.5130616Z Getting action download info
+test	UNKNOWN STEP	2026-10-24T20:45:44.7348753Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+test	UNKNOWN STEP	2026-10-24T20:45:45.0339947Z Download action repository 'actions/setup-node@v7' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+test	UNKNOWN STEP	2026-10-24T20:45:46.0593814Z Download action repository 'actions/upload-artifact@v7' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+test	UNKNOWN STEP	2026-10-24T20:45:46.6094383Z Complete job name: test
+test	UNKNOWN STEP	2026-10-24T20:45:46.6692068Z ##[group]Run actions/checkout@v7
+test	UNKNOWN STEP	2026-10-24T20:45:46.6692561Z with:
+test	UNKNOWN STEP	2026-10-24T20:45:46.6692822Z   repository: FishRaposo/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:45:46.6694790Z   token: ***
+test	UNKNOWN STEP	2026-10-24T20:45:46.6695024Z   ssh-strict: true
+test	UNKNOWN STEP	2026-10-24T20:45:46.6695251Z   ssh-user: git
+test	UNKNOWN STEP	2026-10-24T20:45:46.6695484Z   persist-credentials: true
+test	UNKNOWN STEP	2026-10-24T20:45:46.6695732Z   clean: true
+test	UNKNOWN STEP	2026-10-24T20:45:46.6695966Z   sparse-checkout-cone-mode: true
+test	UNKNOWN STEP	2026-10-24T20:45:46.6696236Z   fetch-depth: 1
+test	UNKNOWN STEP	2026-10-24T20:45:46.6696457Z   fetch-tags: false
+test	UNKNOWN STEP	2026-10-24T20:45:46.6696688Z   show-progress: true
+test	UNKNOWN STEP	2026-10-24T20:45:46.6696927Z   lfs: false
+test	UNKNOWN STEP	2026-10-24T20:45:46.6697133Z   submodules: false
+test	UNKNOWN STEP	2026-10-24T20:45:46.6697362Z   set-safe-directory: true
+test	UNKNOWN STEP	2026-10-24T20:45:46.6697634Z   allow-unsafe-pr-checkout: false
+test	UNKNOWN STEP	2026-10-24T20:45:46.6697973Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:46.7539875Z Syncing repository: FishRaposo/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:45:46.7541177Z ##[group]Getting Git version info
+test	UNKNOWN STEP	2026-10-24T20:45:46.7541648Z Working directory is '/home/runner/work/llm-gateway/llm-gateway'
+test	UNKNOWN STEP	2026-10-24T20:45:46.7542201Z [command]/usr/bin/git version
+test	UNKNOWN STEP	2026-10-24T20:45:46.7542455Z git version 2.55.0
+test	UNKNOWN STEP	2026-10-24T20:45:46.7578190Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:46.7587084Z Temporarily overriding HOME='/home/runner/work/_temp/5daba00e-b744-4996-a5c4-6f3e3dfa7df4' before making global git config changes
+test	UNKNOWN STEP	2026-10-24T20:45:46.7588075Z Adding repository directory to the temporary git global config as a safe directory
+test	UNKNOWN STEP	2026-10-24T20:45:46.7600998Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:45:46.7643483Z Deleting the contents of '/home/runner/work/llm-gateway/llm-gateway'
+test	UNKNOWN STEP	2026-10-24T20:45:46.7646441Z ##[group]Determining repository object format
+test	UNKNOWN STEP	2026-10-24T20:45:46.7647744Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:46.7648498Z ##[group]Initializing the repository
+test	UNKNOWN STEP	2026-10-24T20:45:46.7652581Z [command]/usr/bin/git init /home/runner/work/llm-gateway/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:45:46.7762719Z hint: Using 'master' as the name for the initial branch. This default branch name
+test	UNKNOWN STEP	2026-10-24T20:45:46.7763846Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test	UNKNOWN STEP	2026-10-24T20:45:46.7764698Z hint: to use in all of your new repositories, which will suppress this warning,
+test	UNKNOWN STEP	2026-10-24T20:45:46.7765347Z hint: call:
+test	UNKNOWN STEP	2026-10-24T20:45:46.7765771Z hint:
+test	UNKNOWN STEP	2026-10-24T20:45:46.7766413Z hint: 	git config --global init.defaultBranch <name>
+test	UNKNOWN STEP	2026-10-24T20:45:46.7767127Z hint:
+test	UNKNOWN STEP	2026-10-24T20:45:46.7767690Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test	UNKNOWN STEP	2026-10-24T20:45:46.7768433Z hint: 'development'. The just-created branch can be renamed via this command:
+test	UNKNOWN STEP	2026-10-24T20:45:46.7769290Z hint:
+test	UNKNOWN STEP	2026-10-24T20:45:46.7769796Z hint: 	git branch -m <name>
+test	UNKNOWN STEP	2026-10-24T20:45:46.7770242Z hint:
+test	UNKNOWN STEP	2026-10-24T20:45:46.7770863Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test	UNKNOWN STEP	2026-10-24T20:45:46.7776417Z Initialized empty Git repository in /home/runner/work/llm-gateway/llm-gateway/.git/
+test	UNKNOWN STEP	2026-10-24T20:45:46.7783120Z [command]/usr/bin/git remote add origin https://github.com/FishRaposo/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:45:46.7872643Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:46.7873383Z ##[group]Disabling automatic garbage collection
+test	UNKNOWN STEP	2026-10-24T20:45:46.7875591Z [command]/usr/bin/git config --local gc.auto 0
+test	UNKNOWN STEP	2026-10-24T20:45:46.7905489Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:46.7906428Z ##[group]Setting up auth
+test	UNKNOWN STEP	2026-10-24T20:45:46.7906802Z Removing SSH command configuration
+test	UNKNOWN STEP	2026-10-24T20:45:46.7912496Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test	UNKNOWN STEP	2026-10-24T20:45:46.7934109Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test	UNKNOWN STEP	2026-10-24T20:45:46.8370737Z Removing HTTP extra header
+test	UNKNOWN STEP	2026-10-24T20:45:46.8374806Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test	UNKNOWN STEP	2026-10-24T20:45:46.8398403Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test	UNKNOWN STEP	2026-10-24T20:45:46.8583280Z Removing includeIf entries pointing to credentials config files
+test	UNKNOWN STEP	2026-10-24T20:45:46.8586838Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test	UNKNOWN STEP	2026-10-24T20:45:46.8615354Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test	UNKNOWN STEP	2026-10-24T20:45:46.8798601Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test	UNKNOWN STEP	2026-10-24T20:45:46.8825870Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path /home/runner/work/_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:45:46.8851246Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:45:46.8877692Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:45:46.8902228Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:45:46.8925306Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:46.8925906Z ##[group]Fetching the repository
+test	UNKNOWN STEP	2026-10-24T20:45:46.8930944Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +397d5b03a0e24dc03cb0af6a034d5362d8ef3a31:refs/remotes/pull/13/merge
+test	UNKNOWN STEP	2026-10-24T20:45:47.3254841Z From https://github.com/FishRaposo/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:45:47.3256701Z  * [new ref]         397d5b03a0e24dc03cb0af6a034d5362d8ef3a31 -> pull/13/merge
+test	UNKNOWN STEP	2026-10-24T20:45:47.3259802Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:47.3260690Z ##[group]Determining the checkout info
+test	UNKNOWN STEP	2026-10-24T20:45:47.3261512Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:47.3266246Z [command]/usr/bin/git sparse-checkout disable
+test	UNKNOWN STEP	2026-10-24T20:45:47.3314783Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test	UNKNOWN STEP	2026-10-24T20:45:47.3340023Z ##[group]Checking out the ref
+test	UNKNOWN STEP	2026-10-24T20:45:47.3343409Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/13/merge
+test	UNKNOWN STEP	2026-10-24T20:45:47.3438702Z Note: switching to 'refs/remotes/pull/13/merge'.
+test	UNKNOWN STEP	2026-10-24T20:45:47.3439695Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3439995Z You are in 'detached HEAD' state. You can look around, make experimental
+test	UNKNOWN STEP	2026-10-24T20:45:47.3440610Z changes and commit them, and you can discard any commits you make in this
+test	UNKNOWN STEP	2026-10-24T20:45:47.3441195Z state without impacting any branches by switching back to a branch.
+test	UNKNOWN STEP	2026-10-24T20:45:47.3441481Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3441727Z If you want to create a new branch to retain commits you create, you may
+test	UNKNOWN STEP	2026-10-24T20:45:47.3442200Z do so (now or later) by using -c with the switch command. Example:
+test	UNKNOWN STEP	2026-10-24T20:45:47.3442428Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3442631Z   git switch -c <new-branch-name>
+test	UNKNOWN STEP	2026-10-24T20:45:47.3442843Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3442973Z Or undo this operation with:
+test	UNKNOWN STEP	2026-10-24T20:45:47.3443182Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3443285Z   git switch -
+test	UNKNOWN STEP	2026-10-24T20:45:47.3443510Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3443788Z Turn off this advice by setting config variable advice.detachedHead to false
+test	UNKNOWN STEP	2026-10-24T20:45:47.3444068Z 
+test	UNKNOWN STEP	2026-10-24T20:45:47.3444407Z HEAD is now at 397d5b0 Merge 9c0cc9f8e6746ad2140377709504a9b5bb07648c into 552a6b5b6ccd6df5d2d0e4a05828b0c8653b1941
+test	UNKNOWN STEP	2026-10-24T20:45:47.3460310Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:47.3488047Z [command]/usr/bin/git log -1 --format=%H
+test	UNKNOWN STEP	2026-10-24T20:45:47.3507915Z 397d5b03a0e24dc03cb0af6a034d5362d8ef3a31
+test	UNKNOWN STEP	2026-10-24T20:45:47.3776150Z ##[group]Run actions/setup-node@v7
+test	UNKNOWN STEP	2026-10-24T20:45:47.3776547Z with:
+test	UNKNOWN STEP	2026-10-24T20:45:47.3776824Z   node-version: 22
+test	UNKNOWN STEP	2026-10-24T20:45:47.3777107Z   cache: npm
+test	UNKNOWN STEP	2026-10-24T20:45:47.3777395Z   check-latest: false
+test	UNKNOWN STEP	2026-10-24T20:45:47.3779505Z   token: ***
+test	UNKNOWN STEP	2026-10-24T20:45:47.3779859Z   package-manager-cache: true
+test	UNKNOWN STEP	2026-10-24T20:45:47.3780178Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:47.4821387Z Found in cache @ /opt/hostedtoolcache/node/22.23.3/x64
+test	UNKNOWN STEP	2026-10-24T20:45:47.5630888Z ##[group]Environment details
+test	UNKNOWN STEP	2026-10-24T20:45:47.8450355Z node: v22.23.3
+test	UNKNOWN STEP	2026-10-24T20:45:47.8450800Z npm: 10.9.9
+test	UNKNOWN STEP	2026-10-24T20:45:47.8451222Z yarn: 1.22.22
+test	UNKNOWN STEP	2026-10-24T20:45:47.8452044Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:47.8468594Z [command]/opt/hostedtoolcache/node/22.23.3/x64/bin/npm config get cache
+test	UNKNOWN STEP	2026-10-24T20:45:47.9354183Z /home/runner/.npm
+test	UNKNOWN STEP	2026-10-24T20:45:48.0760486Z Cache hit for: node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb
+test	UNKNOWN STEP	2026-10-24T20:45:49.0899147Z Received 51590444 of 51590444 (100.0%), 62.6 MBs/sec
+test	UNKNOWN STEP	2026-10-24T20:45:49.0900241Z Cache Size: ~49 MB (51590444 B)
+test	UNKNOWN STEP	2026-10-24T20:45:49.1000222Z [command]/usr/bin/tar -xf /home/runner/work/_temp/2d450f8d-de49-44f6-bf50-fc85b4f574aa/cache.tzst -P -C /home/runner/work/llm-gateway/llm-gateway --use-compress-program unzstd
+test	UNKNOWN STEP	2026-10-24T20:45:49.1688296Z Cache restored successfully
+test	UNKNOWN STEP	2026-10-24T20:45:49.1712905Z Cache restored from key: node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb
+test	UNKNOWN STEP	2026-10-24T20:45:49.1837608Z ##[group]Run npm ci
+test	UNKNOWN STEP	2026-10-24T20:45:49.1838010Z ^[[36;1mnpm ci^[[0m
+test	UNKNOWN STEP	2026-10-24T20:45:49.1949912Z shell: /usr/bin/bash -e {0}
+test	UNKNOWN STEP	2026-10-24T20:45:49.1950321Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:55.0826771Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.0837672Z added 252 packages, and audited 253 packages in 6s
+test	UNKNOWN STEP	2026-10-24T20:45:55.0838327Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.0838718Z 80 packages are looking for funding
+test	UNKNOWN STEP	2026-10-24T20:45:55.0839353Z   run `npm fund` for details
+test	UNKNOWN STEP	2026-10-24T20:45:55.0916100Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.0917059Z 3 moderate severity vulnerabilities
+test	UNKNOWN STEP	2026-10-24T20:45:55.0917622Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.0918078Z To address all issues, run:
+test	UNKNOWN STEP	2026-10-24T20:45:55.0918485Z   npm audit fix
+test	UNKNOWN STEP	2026-10-24T20:45:55.0919164Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.0919405Z Run `npm audit` for details.
+test	UNKNOWN STEP	2026-10-24T20:45:55.1141356Z ##[group]Run npx vitest run --coverage
+test	UNKNOWN STEP	2026-10-24T20:45:55.1141723Z ^[[36;1mnpx vitest run --coverage^[[0m
+test	UNKNOWN STEP	2026-10-24T20:45:55.1180080Z shell: /usr/bin/bash -e {0}
+test	UNKNOWN STEP	2026-10-24T20:45:55.1180496Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:45:55.5185278Z ^[[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+test	UNKNOWN STEP	2026-10-24T20:45:55.5187053Z   - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+test	UNKNOWN STEP	2026-10-24T20:45:55.5188325Z Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:55.6154986Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.6158148Z ^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.11 ^[[39m^[[90m/home/runner/work/llm-gateway/llm-gateway^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:55.6159631Z       ^[[2mCoverage enabled with ^[[22m^[[33mv8^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:55.6159987Z 
+test	UNKNOWN STEP	2026-10-24T20:45:55.9631386Z  ^[[32m✓^[[39m tests/handler.test.ts ^[[2m(^[[22m^[[2m20 tests^[[22m^[[2m)^[[22m^[[32m 57^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:55.9871388Z  ^[[32m✓^[[39m tests/streamSemantics.test.ts ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 47^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:56.2381463Z  ^[[32m✓^[[39m tests/fallback.test.ts ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 59^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:56.4123892Z  ^[[32m✓^[[39m tests/pricing.test.ts ^[[2m(^[[22m^[[2m14 tests^[[22m^[[2m)^[[22m^[[32m 9^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:56.7161325Z  ^[[32m✓^[[39m tests/budget.test.ts ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 43^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:56.8444028Z  ^[[32m✓^[[39m tests/monitorAlignment.test.ts ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 17^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:57.7011306Z  ^[[32m✓^[[39m tests/accountIdentity.test.ts ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 1297^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:57.7012444Z      ^[[33m^[[2m✓^[[22m^[[39m streamed spend settles under accountId, never the plaintext key ^[[33m 555^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:57.7013373Z      ^[[33m^[[2m✓^[[22m^[[39m key validation uses the fingerprint index and stores no plaintext ^[[33m 663^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:57.9441480Z  ^[[32m✓^[[39m tests/budgetLifecycle.test.ts ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 64^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:58.6547617Z  ^[[32m✓^[[39m tests/adminAuth.test.ts ^[[2m(^[[22m^[[2m6 tests^[[22m^[[2m)^[[22m^[[33m 1560^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:58.6549783Z      ^[[33m^[[2m✓^[[22m^[[39m rejects a valid NON-ADMIN tenant key with 403 (no privilege escalation) ^[[33m 355^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:58.6550751Z      ^[[33m^[[2m✓^[[22m^[[39m accepts a store key carrying the admin '*' permission (200) ^[[33m 301^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:58.7902382Z  ^[[32m✓^[[39m tests/guardrails.test.ts ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[32m 8^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:59.3146313Z  ^[[32m✓^[[39m tests/circuitBreaker.test.ts ^[[2m(^[[22m^[[2m9 tests^[[22m^[[2m)^[[22m^[[33m 397^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:59.7670949Z  ^[[32m✓^[[39m tests/streaming.test.ts ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 1663^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:59.7672100Z      ^[[33m^[[2m✓^[[22m^[[39m should set SSE headers ^[[33m 556^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:59.7673052Z      ^[[33m^[[2m✓^[[22m^[[39m should write stream chunks and [DONE] ^[[33m 552^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:59.7674159Z      ^[[33m^[[2m✓^[[22m^[[39m should write audit entry after stream completes ^[[33m 553^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:45:59.9223409Z  ^[[32m✓^[[39m tests/proxy.test.ts ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 7^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.0684241Z  ^[[32m✓^[[39m tests/rateLimit.test.ts ^[[2m(^[[22m^[[2m9 tests^[[22m^[[2m)^[[22m^[[32m 8^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.2240127Z  ^[[32m✓^[[39m tests/tenant.test.ts ^[[2m(^[[22m^[[2m6 tests^[[22m^[[2m)^[[22m^[[32m 8^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.3823824Z  ^[[32m✓^[[39m tests/policySanitize.test.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 5^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.8218133Z  ^[[32m✓^[[39m tests/storageDurability.test.ts ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 1389^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.8223299Z      ^[[33m^[[2m✓^[[22m^[[39m api keys validate on a fresh instance after close (bcrypt + fingerprint persist) ^[[33m 670^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.8224688Z      ^[[33m^[[2m✓^[[22m^[[39m pre-existing databases gain new columns via additive migration ^[[33m 700^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:00.9448294Z  ^[[32m✓^[[39m tests/routing.test.ts ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[32m 4^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0687905Z  ^[[32m✓^[[39m tests/admin.test.ts ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[33m 5158^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0705629Z        ^[[33m^[[2m✓^[[22m^[[39m should register a new API key and make it validatable ^[[33m 701^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0706680Z        ^[[33m^[[2m✓^[[22m^[[39m should allow registered key with custom budget ^[[33m 645^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0707621Z        ^[[33m^[[2m✓^[[22m^[[39m should allow registered key with full permissions ^[[33m 805^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0708608Z        ^[[33m^[[2m✓^[[22m^[[39m should revoke a previously valid key ^[[33m 654^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0709703Z        ^[[33m^[[2m✓^[[22m^[[39m should support registering multiple keys independently ^[[33m 1602^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0710743Z        ^[[33m^[[2m✓^[[22m^[[39m should track budget separately per registered key ^[[33m 741^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.0951112Z  ^[[32m✓^[[39m tests/semantic.test.ts ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 6^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.1481424Z  ^[[32m✓^[[39m tests/redisResilience.test.ts ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 609^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.1513866Z      ^[[33m^[[2m✓^[[22m^[[39m reconnects automatically after the backoff window ^[[33m 601^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.2389296Z  ^[[32m✓^[[39m tests/logging.test.ts ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 7^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.3370604Z  ^[[32m✓^[[39m tests/metrics.test.ts ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 14^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.3552118Z  ^[[32m✓^[[39m tests/cache.test.ts ^[[2m(^[[22m^[[2m6 tests^[[22m^[[2m)^[[22m^[[32m 83^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.5263811Z  ^[[32m✓^[[39m tests/tokenCounter.test.ts ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 7^[[2mms^[[22m^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.6777595Z 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6779469Z ^[[2m Test Files ^[[22m ^[[1m^[[32m25 passed^[[39m^[[22m^[[90m (25)^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.6780637Z ^[[2m      Tests ^[[22m ^[[1m^[[32m177 passed^[[39m^[[22m^[[90m (177)^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.6781366Z ^[[2m   Start at ^[[22m 20:45:55
+test	UNKNOWN STEP	2026-10-24T20:46:01.6782501Z ^[[2m   Duration ^[[22m 6.05s^[[2m (transform 532ms, setup 0ms, import 1.61s, tests 12.52s, environment 2ms)^[[22m
+test	UNKNOWN STEP	2026-10-24T20:46:01.6783210Z 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6803794Z ^[[34m % ^[[39m^[[2mCoverage report from ^[[22m^[[33mv8^[[39m
+test	UNKNOWN STEP	2026-10-24T20:46:01.6852755Z -------------------|---------|----------|---------|---------|-------------------
+test	UNKNOWN STEP	2026-10-24T20:46:01.6853857Z File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6854984Z -------------------|---------|----------|---------|---------|-------------------
+test	UNKNOWN STEP	2026-10-24T20:46:01.6863548Z All files          |    57.6 |       43 |   66.53 |   58.79 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6864396Z  src               |     100 |    95.83 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6865148Z   metrics.ts       |     100 |    95.83 |     100 |     100 | 34                
+test	UNKNOWN STEP	2026-10-24T20:46:01.6865992Z  src/admin         |    30.3 |    26.31 |      30 |    30.3 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6866753Z   dashboard.ts     |       0 |        0 |       0 |       0 | 14-100            
+test	UNKNOWN STEP	2026-10-24T20:46:01.6867584Z   routes.ts        |   47.61 |    35.71 |   42.85 |   47.61 | ...10-130,135-164 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6868736Z  src/guardrails    |     100 |    87.23 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6869696Z   index.ts         |     100 |    87.23 |     100 |     100 | ...03,220-223,240 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6882735Z  src/middleware    |   44.28 |    27.46 |   64.58 |   45.59 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6883578Z   auth.ts          |   73.52 |       70 |   88.88 |      75 | ...,35-36,118-121 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6884571Z   budget.ts        |   69.23 |    72.72 |      60 |      72 | 27-32,70-85       
+test	UNKNOWN STEP	2026-10-24T20:46:01.6885300Z   cache.ts         |      25 |       30 |      50 |   26.66 | 20-36,71-77       
+test	UNKNOWN STEP	2026-10-24T20:46:01.6886601Z   logging.ts       |     100 |      100 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6887351Z   policy.ts        |   21.23 |    11.81 |   46.15 |   22.42 | ...43-171,180-277 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6888044Z   rateLimit.ts     |   56.57 |    57.14 |   63.63 |   56.57 | ...53-163,190-207 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6888708Z  src/multi_tenancy |     100 |     87.5 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6889568Z   tenant.ts        |     100 |     87.5 |     100 |     100 | 49                
+test	UNKNOWN STEP	2026-10-24T20:46:01.6890255Z  src/providers     |    10.5 |     5.39 |   18.18 |   11.06 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6890931Z   anthropic.ts     |       0 |        0 |       0 |       0 | 19-219            
+test	UNKNOWN STEP	2026-10-24T20:46:01.6891533Z   base.ts          |     100 |      100 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6892167Z   errors.ts        |       0 |        0 |       0 |       0 | 8-38              
+test	UNKNOWN STEP	2026-10-24T20:46:01.6892734Z   gemini.ts        |       0 |        0 |       0 |       0 | 11-180            
+test	UNKNOWN STEP	2026-10-24T20:46:01.6893402Z   mock.ts          |   77.77 |    69.23 |   77.77 |   81.25 | 38,94-109         
+test	UNKNOWN STEP	2026-10-24T20:46:01.6893977Z   ollama.ts        |       0 |        0 |       0 |       0 | 11-165            
+test	UNKNOWN STEP	2026-10-24T20:46:01.6894570Z   openai.ts        |       0 |        0 |       0 |       0 | 19-222            
+test	UNKNOWN STEP	2026-10-24T20:46:01.6895210Z   registry.ts      |   57.14 |    19.23 |     100 |   57.14 | 24-50,55          
+test	UNKNOWN STEP	2026-10-24T20:46:01.6895819Z  src/proxy         |    88.8 |    66.31 |     100 |    93.1 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6896466Z   request.ts       |   85.18 |    78.12 |     100 |   84.61 | 18,26,34,40       
+test	UNKNOWN STEP	2026-10-24T20:46:01.6897102Z   streaming.ts     |   89.79 |    60.31 |     100 |   95.55 | 91-98,226-233     
+test	UNKNOWN STEP	2026-10-24T20:46:01.6897739Z  src/routing       |   79.03 |    66.66 |   77.41 |   81.21 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6898404Z   ...uitBreaker.ts |   94.44 |     90.9 |   85.71 |   94.44 | 54,98             
+test	UNKNOWN STEP	2026-10-24T20:46:01.6899175Z   fallback.ts      |   92.59 |       75 |     100 |     100 | 47-66             
+test	UNKNOWN STEP	2026-10-24T20:46:01.6899789Z   router.ts        |     100 |      100 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6900417Z   rules.ts         |   36.95 |       28 |   45.45 |   36.58 | ...77-133,151-157 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6901030Z   semantic.ts      |   90.47 |    85.96 |     100 |      94 | 84-86             
+test	UNKNOWN STEP	2026-10-24T20:46:01.6901634Z  src/shared        |      95 |       90 |     100 |   94.44 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6902317Z   pricing.ts       |     100 |      100 |     100 |     100 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6902933Z   tokenCounter.ts  |    87.5 |       50 |     100 |   85.71 | 27                
+test	UNKNOWN STEP	2026-10-24T20:46:01.6903554Z  src/storage       |   67.71 |    59.23 |   84.74 |   69.53 |                   
+test	UNKNOWN STEP	2026-10-24T20:46:01.6904229Z   apiKeyStore.ts   |   69.76 |    56.45 |   93.33 |   71.25 | ...62,171,180-189 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6904871Z   auditLog.ts      |   64.17 |    69.23 |   88.88 |   63.93 | ...42-143,182-188 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6905699Z   budgetTracker.ts |   70.33 |    58.53 |   84.61 |   73.05 | ...70-473,495-497 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6906363Z   cacheStore.ts    |   58.49 |    47.82 |   66.66 |      60 | ...97-101,116-132 
+test	UNKNOWN STEP	2026-10-24T20:46:01.6907086Z -------------------|---------|----------|---------|---------|-------------------
+test	UNKNOWN STEP	2026-10-24T20:46:01.7549542Z ##[group]Run actions/upload-artifact@v7
+test	UNKNOWN STEP	2026-10-24T20:46:01.7549979Z with:
+test	UNKNOWN STEP	2026-10-24T20:46:01.7550339Z   name: coverage
+test	UNKNOWN STEP	2026-10-24T20:46:01.7550734Z   path: ./coverage/
+test	UNKNOWN STEP	2026-10-24T20:46:01.7551077Z   if-no-files-found: warn
+test	UNKNOWN STEP	2026-10-24T20:46:01.7551492Z   compression-level: 6
+test	UNKNOWN STEP	2026-10-24T20:46:01.7551853Z   overwrite: false
+test	UNKNOWN STEP	2026-10-24T20:46:01.7552305Z   include-hidden-files: false
+test	UNKNOWN STEP	2026-10-24T20:46:01.7552699Z   archive: true
+test	UNKNOWN STEP	2026-10-24T20:46:01.7553003Z ##[endgroup]
+test	UNKNOWN STEP	2026-10-24T20:46:01.8870715Z With the provided path, there will be 52 files uploaded
+test	UNKNOWN STEP	2026-10-24T20:46:01.8908622Z Artifact name is valid!
+test	UNKNOWN STEP	2026-10-24T20:46:01.8909477Z Root directory input is valid!
+test	UNKNOWN STEP	2026-10-24T20:46:02.2487989Z Uploading artifact: coverage.zip
+test	UNKNOWN STEP	2026-10-24T20:46:02.2488827Z Beginning upload of artifact content to blob storage
+test	UNKNOWN STEP	2026-10-24T20:46:02.5907776Z Uploaded bytes 233234
+test	UNKNOWN STEP	2026-10-24T20:46:02.6276159Z Finished uploading artifact content to blob storage!
+test	UNKNOWN STEP	2026-10-24T20:46:02.6277616Z SHA256 digest of uploaded artifact is 9acdf7fc949ef2de7c9ac3242d9c536c49eb79a48e830b4340e8cac0319c8ef7
+test	UNKNOWN STEP	2026-10-24T20:46:02.6278343Z Finalizing artifact upload
+test	UNKNOWN STEP	2026-10-24T20:46:03.1110692Z Artifact coverage successfully finalized. Artifact ID 12575135824
+test	UNKNOWN STEP	2026-10-24T20:46:03.1111883Z Artifact coverage has been successfully uploaded! Final size is 233234 bytes. Artifact ID is 12575135824
+test	UNKNOWN STEP	2026-10-24T20:46:03.1114140Z Artifact download URL: https://github.com/FishRaposo/llm-gateway/actions/runs/40131233212/artifacts/12575135824
+test	UNKNOWN STEP	2026-10-24T20:46:03.2123974Z Post job cleanup.
+test	UNKNOWN STEP	2026-10-24T20:46:03.3082428Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-87afc4f30d12fe018fb98b51cdbeb5825f2c1bf5459cfaf86800eb86764fa4eb, not saving cache.
+test	UNKNOWN STEP	2026-10-24T20:46:03.3319037Z Post job cleanup.
+test	UNKNOWN STEP	2026-10-24T20:46:03.4065290Z [command]/usr/bin/git version
+test	UNKNOWN STEP	2026-10-24T20:46:03.4112062Z git version 2.55.0
+test	UNKNOWN STEP	2026-10-24T20:46:03.4140010Z Temporarily overriding HOME='/home/runner/work/_temp/2ef95931-8b69-4505-b7df-a6808e2abeff' before making global git config changes
+test	UNKNOWN STEP	2026-10-24T20:46:03.4141369Z Adding repository directory to the temporary git global config as a safe directory
+test	UNKNOWN STEP	2026-10-24T20:46:03.4146327Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+test	UNKNOWN STEP	2026-10-24T20:46:03.4570481Z Removing SSH command configuration
+test	UNKNOWN STEP	2026-10-24T20:46:03.4573319Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test	UNKNOWN STEP	2026-10-24T20:46:03.4626058Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test	UNKNOWN STEP	2026-10-24T20:46:03.4940021Z Removing HTTP extra header
+test	UNKNOWN STEP	2026-10-24T20:46:03.4941338Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test	UNKNOWN STEP	2026-10-24T20:46:03.4980018Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test	UNKNOWN STEP	2026-10-24T20:46:03.5201529Z Removing includeIf entries pointing to credentials config files
+test	UNKNOWN STEP	2026-10-24T20:46:03.5205220Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test	UNKNOWN STEP	2026-10-24T20:46:03.5228314Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.5238287Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.5246836Z includeif.gitdir:/github/workspace/.git.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.5247665Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.5249934Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.5268623Z /home/runner/work/_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.5288146Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-77e76b5d\-f61c\-4ed3\-b552\-2d3e146b8426\.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.5748857Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.5771587Z /home/runner/work/_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.5779527Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-77e76b5d\-f61c\-4ed3\-b552\-2d3e146b8426\.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.6876460Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.6900497Z /github/runner_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.6907077Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-77e76b5d\-f61c\-4ed3\-b552\-2d3e146b8426\.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.7681602Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+test	UNKNOWN STEP	2026-10-24T20:46:03.7703093Z /github/runner_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.7714060Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-77e76b5d\-f61c\-4ed3\-b552\-2d3e146b8426\.config
+test	UNKNOWN STEP	2026-10-24T20:46:03.8654039Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test	UNKNOWN STEP	2026-10-24T20:46:03.8886299Z Removing credentials config '/home/runner/work/_temp/git-credentials-77e76b5d-f61c-4ed3-b552-2d3e146b8426.config'
+test	UNKNOWN STEP	2026-10-24T20:46:03.9026970Z Cleaning up orphan processes
+dashboard	UNKNOWN STEP	﻿2026-10-24T20:45:44.5496243Z Current runner version: '2.338.0'
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5511862Z ##[group]Runner Image Provisioner
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5512476Z Hosted Compute Agent
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5512922Z Version: 20261021.618
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5513370Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5513851Z Build Date: 2026-10-21T00:45:21Z
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5514347Z Worker ID: {da25530d-55fb-46eb-b602-c1f3354133df}
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5515200Z Region: centralus
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5515606Z Cloud: Azure
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5516032Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5516978Z ##[group]Operating System
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5517425Z Ubuntu
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5517783Z 26.04.1
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5518131Z LTS
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5518554Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5518928Z ##[group]Runner Image
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5519344Z Image: ubuntu-26.04
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5519729Z Version: 20261012.163.1
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5520633Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261012.163/images/ubuntu/Ubuntu2604-Readme.md
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5521669Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261012.163
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5522307Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5523187Z ##[group]GITHUB_TOKEN Permissions
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5524974Z Contents: read
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5525453Z Metadata: read
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5525864Z Packages: read
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5526250Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5527663Z Secret source: Actions
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5528313Z Cache mode: write
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5528852Z Prepare workflow directory
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5782465Z Prepare all required actions
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.5820555Z Getting action download info
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.8632342Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+dashboard	UNKNOWN STEP	2026-10-24T20:45:44.9502850Z Download action repository 'actions/setup-node@v7' (SHA:949feb2413d6458794dcd2491c4babbbce0c15c1)
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.6533695Z Complete job name: dashboard
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7177732Z ##[group]Run actions/checkout@v7
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7178296Z with:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7178680Z   repository: FishRaposo/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7181272Z   token: ***
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7181653Z   ssh-strict: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7182067Z   ssh-user: git
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7182490Z   persist-credentials: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7182907Z   clean: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7183291Z   sparse-checkout-cone-mode: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7183709Z   fetch-depth: 1
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7184095Z   fetch-tags: false
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7184463Z   show-progress: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7185157Z   lfs: false
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7185595Z   submodules: false
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7186014Z   set-safe-directory: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7186445Z   allow-unsafe-pr-checkout: false
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.7187081Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8055391Z Syncing repository: FishRaposo/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8057506Z ##[group]Getting Git version info
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8058630Z Working directory is '/home/runner/work/llm-gateway/llm-gateway'
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8059824Z [command]/usr/bin/git version
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8060463Z git version 2.55.0
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8072323Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8079904Z Temporarily overriding HOME='/home/runner/work/_temp/029e6d3d-944e-44c2-b69d-ed1fa04ccc68' before making global git config changes
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8082332Z Adding repository directory to the temporary git global config as a safe directory
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8084095Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8225935Z Deleting the contents of '/home/runner/work/llm-gateway/llm-gateway'
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8227425Z ##[group]Determining repository object format
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8228371Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8229137Z ##[group]Initializing the repository
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8230321Z [command]/usr/bin/git init /home/runner/work/llm-gateway/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8966497Z hint: Using 'master' as the name for the initial branch. This default branch name
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8967601Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8968392Z hint: to use in all of your new repositories, which will suppress this warning,
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8968966Z hint: call:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8969331Z hint:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8969747Z hint: 	git config --global init.defaultBranch <name>
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8970259Z hint:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8970739Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8971434Z hint: 'development'. The just-created branch can be renamed via this command:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8972010Z hint:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8972352Z hint: 	git branch -m <name>
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8972719Z hint:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8973245Z hint: Disable this message with "git config set advice.defaultBranchName false"
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8978104Z Initialized empty Git repository in /home/runner/work/llm-gateway/llm-gateway/.git/
+dashboard	UNKNOWN STEP	2026-10-24T20:45:45.8984847Z [command]/usr/bin/git remote add origin https://github.com/FishRaposo/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0116989Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0118349Z ##[group]Disabling automatic garbage collection
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0121275Z [command]/usr/bin/git config --local gc.auto 0
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0747523Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0748983Z ##[group]Setting up auth
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0749848Z Removing SSH command configuration
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0752626Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.0779722Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1085766Z Removing HTTP extra header
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1087652Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1107715Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1281848Z Removing includeIf entries pointing to credentials config files
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1283822Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1307546Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1481501Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.1934398Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path /home/runner/work/_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.2538837Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.3714016Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.3910269Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.4064128Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.4065246Z ##[group]Fetching the repository
+dashboard	UNKNOWN STEP	2026-10-24T20:45:46.4069106Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +397d5b03a0e24dc03cb0af6a034d5362d8ef3a31:refs/remotes/pull/13/merge
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.0240305Z From https://github.com/FishRaposo/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.0241174Z  * [new ref]         397d5b03a0e24dc03cb0af6a034d5362d8ef3a31 -> pull/13/merge
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.0246286Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.0246910Z ##[group]Determining the checkout info
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.0247420Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.0252484Z [command]/usr/bin/git sparse-checkout disable
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.1447150Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.1824741Z ##[group]Checking out the ref
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.1828677Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/13/merge
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2703816Z Note: switching to 'refs/remotes/pull/13/merge'.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2704383Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2705140Z You are in 'detached HEAD' state. You can look around, make experimental
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2706042Z changes and commit them, and you can discard any commits you make in this
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2706774Z state without impacting any branches by switching back to a branch.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2707375Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2707825Z If you want to create a new branch to retain commits you create, you may
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2708621Z do so (now or later) by using -c with the switch command. Example:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2709165Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2709514Z   git switch -c <new-branch-name>
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2709902Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2710192Z Or undo this operation with:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2710619Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2710867Z   git switch -
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2711230Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2711790Z Turn off this advice by setting config variable advice.detachedHead to false
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2712362Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2712878Z HEAD is now at 397d5b0 Merge 9c0cc9f8e6746ad2140377709504a9b5bb07648c into 552a6b5b6ccd6df5d2d0e4a05828b0c8653b1941
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2714520Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2745325Z [command]/usr/bin/git log -1 --format=%H
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.2762930Z 397d5b03a0e24dc03cb0af6a034d5362d8ef3a31
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3244060Z ##[group]Run actions/setup-node@v7
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3244303Z with:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3244481Z   node-version: 22
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3244975Z   cache: npm
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3245247Z   cache-dependency-path: dashboard/package-lock.json
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3245497Z   check-latest: false
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3247070Z   token: ***
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3247256Z   package-manager-cache: true
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.3247468Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.4212564Z Found in cache @ /opt/hostedtoolcache/node/22.23.3/x64
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.5089358Z ##[group]Environment details
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.7703843Z node: v22.23.3
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.7704121Z npm: 10.9.9
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.7704265Z yarn: 1.22.22
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.7704958Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.7718258Z [command]/opt/hostedtoolcache/node/22.23.3/x64/bin/npm config get cache
+dashboard	UNKNOWN STEP	2026-10-24T20:45:47.8530757Z /home/runner/.npm
+dashboard	UNKNOWN STEP	2026-10-24T20:45:48.0112151Z Cache hit for: node-cache-Linux-x64-npm-1f50208a88d8e196dee23f443ce454788af156a9381ed39bef4caf3fe545a353
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.1426001Z Received 122694688 of 126888992 (96.7%), 116.9 MBs/sec
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.1822151Z Received 126888992 of 126888992 (100.0%), 116.0 MBs/sec
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.1822630Z Cache Size: ~121 MB (126888992 B)
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.1850082Z [command]/usr/bin/tar -xf /home/runner/work/_temp/eee5c661-affb-455a-a9b5-9712f7b6ced3/cache.tzst -P -C /home/runner/work/llm-gateway/llm-gateway --use-compress-program unzstd
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.3199424Z Cache restored successfully
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.3244137Z Cache restored from key: node-cache-Linux-x64-npm-1f50208a88d8e196dee23f443ce454788af156a9381ed39bef4caf3fe545a353
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.3409176Z ##[group]Run npm ci
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.3409489Z ^[[36;1mnpm ci^[[0m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.3522193Z shell: /usr/bin/bash -e {0}
+dashboard	UNKNOWN STEP	2026-10-24T20:45:49.3522656Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:51.8368381Z npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+dashboard	UNKNOWN STEP	2026-10-24T20:45:52.9871016Z npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8206008Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8206687Z added 472 packages, and audited 473 packages in 6s
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8206917Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8207043Z 160 packages are looking for funding
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8207268Z   run `npm fund` for details
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8213099Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8213280Z found 0 vulnerabilities
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8513326Z ##[group]Run npm run lint
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8513561Z ^[[36;1mnpm run lint^[[0m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8552513Z shell: /usr/bin/bash -e {0}
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.8552775Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.9278973Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.9279436Z > llm-gateway-dashboard@1.0.0 lint
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.9279734Z > eslint .
+dashboard	UNKNOWN STEP	2026-10-24T20:45:55.9279839Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:57.6500967Z ##[group]Run npx vitest run
+dashboard	UNKNOWN STEP	2026-10-24T20:45:57.6501218Z ^[[36;1mnpx vitest run^[[0m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:57.6536303Z shell: /usr/bin/bash -e {0}
+dashboard	UNKNOWN STEP	2026-10-24T20:45:57.6536529Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:58.0573451Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:58.0575586Z ^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.12 ^[[39m^[[90m/home/runner/work/llm-gateway/llm-gateway/dashboard^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:58.0576131Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:58.8096477Z  ^[[32m✓^[[39m src/lib/scenario.test.ts ^[[2m(^[[22m^[[2m6 tests^[[22m^[[2m)^[[22m^[[32m 7^[[2mms^[[22m^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:58.8186206Z  ^[[32m✓^[[39m src/lib/dashboard-data.test.ts ^[[2m(^[[22m^[[2m17 tests^[[22m^[[2m)^[[22m^[[32m 15^[[2mms^[[22m^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4197388Z  ^[[32m✓^[[39m src/components/ErrorBoundary.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 80^[[2mms^[[22m^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4627940Z  ^[[32m✓^[[39m src/components/DashboardView.test.tsx ^[[2m(^[[22m^[[2m14 tests^[[22m^[[2m)^[[22m^[[33m 545^[[2mms^[[22m^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4675491Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4676535Z ^[[2m Test Files ^[[22m ^[[1m^[[32m4 passed^[[39m^[[22m^[[90m (4)^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4677210Z ^[[2m      Tests ^[[22m ^[[1m^[[32m41 passed^[[39m^[[22m^[[90m (41)^[[39m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4677780Z ^[[2m   Start at ^[[22m 20:45:58
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4678643Z ^[[2m   Duration ^[[22m 1.40s^[[2m (transform 343ms, setup 377ms, import 519ms, tests 647ms, environment 1.37s)^[[22m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.4678921Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5103335Z ##[group]Run npm run build
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5103553Z ^[[36;1mnpm run build^[[0m
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5137814Z shell: /usr/bin/bash -e {0}
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5138133Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5906908Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5907303Z > llm-gateway-dashboard@1.0.0 build
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5907620Z > next build
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.5907723Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8279467Z ▲ Next.js 16.4.3 (Turbopack)
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8365334Z ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8366193Z  We detected multiple lockfiles and selected the directory of /home/runner/work/llm-gateway/llm-gateway/package-lock.json as the root directory.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8367176Z  To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8368513Z    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8369203Z  Detected additional lockfiles: 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8369639Z    * /home/runner/work/llm-gateway/llm-gateway/dashboard/package-lock.json
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8369939Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8385476Z ✓ Running next.config.js took 10ms
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8386678Z ⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8635527Z Attention: Next.js now collects completely anonymous telemetry regarding usage.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8636434Z This information is used to shape Next.js' roadmap and prioritize features.
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8637305Z You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8638101Z https://nextjs.org/telemetry
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.8638707Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.9296150Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:45:59.9509987Z   Creating an optimized production build ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:01.9114224Z ✓ Compiled successfully in 1938ms
+dashboard	UNKNOWN STEP	2026-10-24T20:46:01.9195791Z   Running TypeScript ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:03.6985308Z   Finished TypeScript in 1784ms ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:03.7013598Z   Collecting page data using 3 workers ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.0677096Z   Generating static pages using 3 workers (0/3) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.1762128Z ✓ Generating static pages using 3 workers (3/3) in 107ms
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.1792830Z   Finalizing page optimization ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3225129Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3235205Z Route (app)
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3235691Z ┌ ○ /
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3235971Z └ ○ /_not-found
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3236114Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3236124Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3236322Z ○  (Static)  prerendered as static content
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3236467Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3594354Z ##[group]Run npx playwright install --with-deps chromium
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3595445Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3630063Z shell: /usr/bin/bash -e {0}
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.3630287Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.8519113Z Installing dependencies...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.8595163Z Switching to root user to install dependencies...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9179497Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9536017Z Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9566042Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9636703Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9660831Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9692303Z Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9802565Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [746 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9958525Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [176 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:04.9967920Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [334 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0025979Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [110 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0060236Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [607 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0117247Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [141 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0121529Z Get:15 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main armhf Packages [967 B]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0123740Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [206 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0143941Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [67.7 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0156123Z Get:16 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [114 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:05.0210292Z Get:17 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [125 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.2111510Z Fetched 3043 kB in 0s (13.1 MB/s)
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.7046163Z Reading package lists...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.7271294Z Reading package lists...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8211601Z Building dependency tree...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8217512Z Reading state information...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8484869Z libasound2t64 is already the newest version (1.2.15.3-1ubuntu1.1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8485594Z libasound2t64 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8486078Z libatk-bridge2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8486508Z libatk-bridge2.0-0t64 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8487021Z libatk1.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8487475Z libatk1.0-0t64 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8488331Z libatspi2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8488775Z libatspi2.0-0t64 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8489141Z libcairo2 is already the newest version (1.18.4-3).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8489510Z libcairo2 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8489932Z libcups2t64 is already the newest version (2.4.16-1ubuntu1.3).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8490294Z libcups2t64 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8490706Z libdbus-1-3 is already the newest version (1.16.2-2ubuntu4).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8491111Z libdbus-1-3 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8491491Z libdrm2 is already the newest version (2.4.131-1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8491923Z libdrm2 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8492321Z libgbm1 is already the newest version (26.0.8-1ubuntu0.3).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8492959Z libgbm1 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8493359Z libglib2.0-0t64 is already the newest version (2.88.0-1ubuntu0.1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8493789Z libglib2.0-0t64 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8494208Z libnspr4 is already the newest version (2:4.38.2-1ubuntu1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8494604Z libnspr4 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8495211Z libpango-1.0-0 is already the newest version (1.57.0-1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8495606Z libpango-1.0-0 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8496031Z libx11-6 is already the newest version (2:1.8.13-1ubuntu0.1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8496419Z libx11-6 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8496794Z libxcb1 is already the newest version (1.17.0-2ubuntu1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8497176Z libxcb1 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8497590Z libxcomposite1 is already the newest version (1:0.4.6-1build1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8498010Z libxcomposite1 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8498422Z libxdamage1 is already the newest version (1:1.1.7-1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8498838Z libxdamage1 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8499369Z libxext6 is already the newest version (2:1.3.4-1build3).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8499758Z libxext6 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8500146Z libxfixes3 is already the newest version (1:6.0.0-2build2).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8500533Z libxfixes3 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8500922Z libxkbcommon0 is already the newest version (1.13.1-1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8501294Z libxkbcommon0 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8501694Z libxrandr2 is already the newest version (2:1.5.4-1build1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8502080Z libxrandr2 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8502549Z fonts-noto-color-emoji is already the newest version (2.051-1build1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8503073Z libfontconfig1 is already the newest version (2.17.1-3ubuntu1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8503482Z libfontconfig1 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8503921Z libfreetype6 is already the newest version (2.14.2+dfsg-1ubuntu0.2).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8504329Z libfreetype6 set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8505046Z fonts-liberation is already the newest version (1:2.1.5-3build1).
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8505527Z fonts-liberation set to manually installed.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.8818968Z Solving dependencies...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9599890Z The following additional packages will be installed:
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9605816Z   libnss3-tools xfonts-encodings xfonts-utils xserver-common
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9613628Z Recommended packages:
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9613973Z   fonts-ipafont-mincho fonts-tlwg-loma
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9768311Z The following NEW packages will be installed:
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9768871Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9775218Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9775671Z   xfonts-utils
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9781428Z The following packages will be upgraded:
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9786619Z   libnss3 libnss3-tools xserver-common xvfb
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9936656Z 4 upgraded, 9 newly installed, 0 to remove and 81 not upgraded.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9937374Z Need to get 24.9 MB of archives.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9937772Z After this operation, 80.2 MB of additional disk space will be used.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:08.9938216Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:09.0525608Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:09.2687811Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:09.5183622Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:09.5753055Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:09.7508531Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:09.9833418Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libnss3 amd64 2:3.120-1ubuntu2.2 [1518 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.0314875Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libnss3-tools amd64 2:3.120-1ubuntu2.2 [628 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.1213509Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.1627274Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.1986996Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.2373724Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.2753188Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 xserver-common all 2:21.1.22-1ubuntu1.3 [30.0 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.3107922Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 xvfb amd64 2:21.1.22-1ubuntu1.3 [905 kB]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.5629096Z Fetched 24.9 MB in 1s (18.7 MB/s)
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.5830433Z Selecting previously unselected package fonts-ipafont-gothic.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6026470Z (Reading database ... 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6026754Z (Reading database ... 5%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6026960Z (Reading database ... 10%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6027154Z (Reading database ... 15%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6027346Z (Reading database ... 20%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6027525Z (Reading database ... 25%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6027708Z (Reading database ... 30%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6027884Z (Reading database ... 35%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6028072Z (Reading database ... 40%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6028337Z (Reading database ... 45%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6028653Z (Reading database ... 50%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6378406Z (Reading database ... 55%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.6969956Z (Reading database ... 60%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.7339319Z (Reading database ... 65%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.7949683Z (Reading database ... 70%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.8217007Z (Reading database ... 75%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:10.8913215Z (Reading database ... 80%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.0329122Z (Reading database ... 85%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.1845138Z (Reading database ... 90%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.3367483Z (Reading database ... 95%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.3367811Z (Reading database ... 100%
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.3368169Z (Reading database ... 211065 files and directories currently installed.)
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.3409943Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.3592128Z Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.4668063Z Selecting previously unselected package fonts-freefont-ttf.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.4765637Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-4build1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.4772677Z Unpacking fonts-freefont-ttf (20211204+svn4273-4build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.5903237Z Selecting previously unselected package fonts-tlwg-loma-otf.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.6002105Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1build1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.6009242Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.6171688Z Selecting previously unselected package fonts-unifont.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.6268802Z Preparing to unpack .../03-fonts-unifont_1%3a16.0.04-1build1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.6276056Z Unpacking fonts-unifont (1:16.0.04-1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.8454089Z Selecting previously unselected package fonts-wqy-zenhei.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.8557358Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8build1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:11.8657770Z Unpacking fonts-wqy-zenhei (0.9.45-8build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.0321638Z Preparing to unpack .../05-libnss3_2%3a3.120-1ubuntu2.2_amd64v3.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.0355565Z Unpacking libnss3:amd64 (2:3.120-1ubuntu2.2) over (2:3.120-1ubuntu2.1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1089676Z Preparing to unpack .../06-libnss3-tools_2%3a3.120-1ubuntu2.2_amd64v3.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1110369Z Unpacking libnss3-tools (2:3.120-1ubuntu2.2) over (2:3.120-1ubuntu2.1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1572200Z Selecting previously unselected package xfonts-encodings.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1673122Z Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu3_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1680392Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu3) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1881330Z Selecting previously unselected package xfonts-utils.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1965414Z Preparing to unpack .../08-xfonts-utils_1%3a7.7+7build1_amd64v3.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.1972956Z Unpacking xfonts-utils (1:7.7+7build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.2230027Z Selecting previously unselected package xfonts-cyrillic.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.2309449Z Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1build1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.2317078Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.2618305Z Selecting previously unselected package xfonts-scalable.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.2698102Z Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3build1_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.2705917Z Unpacking xfonts-scalable (1:1.0.3-1.3build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.3205007Z Preparing to unpack .../11-xserver-common_2%3a21.1.22-1ubuntu1.3_all.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.3230228Z Unpacking xserver-common (2:21.1.22-1ubuntu1.3) over (2:21.1.22-1ubuntu1.2) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.3563217Z Preparing to unpack .../12-xvfb_2%3a21.1.22-1ubuntu1.3_amd64v3.deb ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.3585526Z Unpacking xvfb (2:21.1.22-1ubuntu1.3) over (2:21.1.22-1ubuntu1.2) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4240629Z Setting up fonts-wqy-zenhei (0.9.45-8build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4363540Z Setting up fonts-freefont-ttf (20211204+svn4273-4build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4385643Z Setting up libnss3:amd64 (2:3.120-1ubuntu2.2) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4408704Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4430111Z Setting up xfonts-encodings (1:1.0.5-0ubuntu3) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4451192Z Setting up fonts-ipafont-gothic (00303-23ubuntu1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4503342Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4516926Z Setting up xserver-common (2:21.1.22-1ubuntu1.3) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4536154Z Setting up libnss3-tools (2:3.120-1ubuntu2.2) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4556216Z Setting up fonts-unifont (1:16.0.04-1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4576416Z Setting up xvfb (2:21.1.22-1ubuntu1.3) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4596638Z Setting up xfonts-utils (1:7.7+7build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.4642337Z Setting up xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.5011265Z Setting up xfonts-scalable (1:1.0.3-1.3build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.5330085Z Processing triggers for libc-bin (2.43-2ubuntu2.4) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.7178489Z Processing triggers for man-db (2.13.1-1build1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.7199674Z Not building database; man-db/auto-update is not 'true'.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:12.7214008Z Processing triggers for fontconfig (2.17.1-3ubuntu1) ...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2291891Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2292602Z Running kernel seems to be up-to-date.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2292864Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2292962Z Restarting services...
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2416110Z  systemctl restart udisks2.service
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2945309Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2946350Z Service restarts being deferred:
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2946982Z  systemctl restart hosted-compute-agent.service
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2947386Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2947793Z No containers need to be restarted.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2948283Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2948837Z No user sessions are running outdated binaries.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2949127Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:13.2949799Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.0336039Z Downloading Chrome for Testing 156.0.8078.4 (playwright chromium v1248) from https://cdn.playwright.dev/builds/cft/156.0.8078.4/linux64/chrome-linux64.zip
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.3957256Z |                                                                                |   0% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.6367398Z |■■■■■■■■                                                                        |  10% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.6825914Z |■■■■■■■■■■■■■■■■                                                                |  20% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.7242916Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.7909230Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.8379298Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.8940023Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.9431555Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:14.9945396Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:15.0445796Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:15.0966233Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 191.1 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:17.6712280Z Chrome for Testing 156.0.8078.4 (playwright chromium v1248) downloaded to /home/runner/.cache/ms-playwright/chromium-1248
+dashboard	UNKNOWN STEP	2026-10-24T20:46:17.6714280Z Downloading FFmpeg (playwright ffmpeg v1013) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1013/ffmpeg-linux.zip
+dashboard	UNKNOWN STEP	2026-10-24T20:46:17.9667849Z |                                                                                |   0% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:17.9990307Z |■■■■■■■■                                                                        |  10% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0108234Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0205474Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0239484Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0273350Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0332542Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0362080Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0378444Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0393788Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0406731Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.2 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0875925Z FFmpeg (playwright ffmpeg v1013) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1013
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.0878957Z Downloading Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) from https://cdn.playwright.dev/builds/cft/156.0.8078.4/linux64/chrome-headless-shell-linux64.zip
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.4279168Z |                                                                                |   0% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.6237281Z |■■■■■■■■                                                                        |  10% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.6545609Z |■■■■■■■■■■■■■■■■                                                                |  20% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.6856294Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.7078113Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.7300711Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.7559321Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.7797939Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.8056173Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.8293526Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:18.8575333Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 120 MiB
+dashboard	UNKNOWN STEP	2026-10-24T20:46:20.7143213Z Chrome Headless Shell 156.0.8078.4 (playwright chromium-headless-shell v1248) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1248
+dashboard	UNKNOWN STEP	2026-10-24T20:46:20.7328870Z ##[group]Run npx playwright test
+dashboard	UNKNOWN STEP	2026-10-24T20:46:20.7329197Z ^[[36;1mnpx playwright test^[[0m
+dashboard	UNKNOWN STEP	2026-10-24T20:46:20.7363358Z shell: /usr/bin/bash -e {0}
+dashboard	UNKNOWN STEP	2026-10-24T20:46:20.7363706Z ##[endgroup]
+dashboard	UNKNOWN STEP	2026-10-24T20:46:21.7900634Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:21.7901363Z Running 10 tests using 2 workers
+dashboard	UNKNOWN STEP	2026-10-24T20:46:21.7901678Z 
+dashboard	UNKNOWN STEP	2026-10-24T20:46:22.1007485Z [1/10] [chromium] › e2e/dashboard.smoke.spec.ts:11:7 › LLM Gateway dashboard — offline preview › renders the console shell and connected-failure banner
+dashboard	UNKNOWN STEP	2026-10-24T20:46:22.1578415Z [2/10] [chromium] › e2e/a11y.spec.ts:6:7 › dashboard accessibility › no serious/critical violations on the main console
+dashboard	UNKNOWN STEP	2026-10-24T20:46:22.9462258Z [3/10] [chromium] › e2e/dashboard.smoke.spec.ts:27:7 › LLM Gateway dashboard — offline preview › guided scenario journey updates all panels from one state
+dashboard	UNKNOWN STEP	2026-10-24T20:46:23.6269054Z [4/10] [chromium] › e2e/dashboard.smoke.spec.ts:50:7 › LLM Gateway dashboard — offline preview › scenario buttons are keyboard-operable
+dashboard	UNKNOWN STEP	2026-10-24T20:46:23.7204365Z [5/10] [chromium] › e2e/a11y.spec.ts:20:7 › dashboard accessibility › interactive state changes keep the page accessible
+dashboard	UNKNOWN STEP	2026-10-24T20:46:24.4196730Z [6/10] [mobile-chromium] › e2e/a11y.spec.ts:6:7 › dashboard accessibility › no serious/critical violations on the main console
+dashboard	UNKNOWN STEP	2026-10-24T20:46:25.2731672Z [7/10] [mobile-chromium] › e2e/dashboard.smoke.spec.ts:11:7 › LLM Gateway dashboard — offline preview › renders the console shell and connected-failure banner
+dashboard	UNKNOWN STEP	2026-10-24T20:46:25.8694123Z [8/10] [mobile-chromium] › e2e/dashboard.smoke.spec.ts:27:7 › LLM Gateway dashboard — offline preview › guided scenario journey updates all panels from one state
+dashboard	UNKNOWN STEP	2026-10-24T20:46:25.9047986Z [9/10] [mobile-chromium] › e2e/a11y.spec.ts:20:7 › dashboard accessibility › interactive state changes keep the page accessible
+dashboard	UNKNOWN STEP	2026-10-24T20:46:26.4551207Z [10/10] [mobile-chromium] › e2e/dashboard.smoke.spec.ts:50:7 › LLM Gateway dashboard — offline preview › scenario buttons are keyboard-operable
+dashboard	UNKNOWN STEP	2026-10-24T20:46:26.9949219Z   10 passed (5.7s)
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.0431272Z Post job cleanup.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.1245564Z Cache hit occurred on the primary key node-cache-Linux-x64-npm-1f50208a88d8e196dee23f443ce454788af156a9381ed39bef4caf3fe545a353, not saving cache.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.1363090Z Post job cleanup.
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.1999123Z [command]/usr/bin/git version
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2028801Z git version 2.55.0
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2052513Z Temporarily overriding HOME='/home/runner/work/_temp/e7964e18-7ba4-4ff0-97c0-6ef77809d3c4' before making global git config changes
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2053671Z Adding repository directory to the temporary git global config as a safe directory
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2056096Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/llm-gateway/llm-gateway
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2084133Z Removing SSH command configuration
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2089710Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2109915Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2293044Z Removing HTTP extra header
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2298186Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2320788Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2565036Z Removing includeIf entries pointing to credentials config files
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2569923Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2592574Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2593776Z includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2594614Z includeif.gitdir:/github/workspace/.git.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2595490Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2599873Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2621808Z /home/runner/work/_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2630562Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-dcd3718c\-6c29\-42e0\-9d54\-d0bbaf16f84c\.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2663529Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2679464Z /home/runner/work/_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2686790Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/llm-gateway/llm-gateway/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-dcd3718c\-6c29\-42e0\-9d54\-d0bbaf16f84c\.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2710247Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2725227Z /github/runner_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2730664Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-dcd3718c\-6c29\-42e0\-9d54\-d0bbaf16f84c\.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2753274Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2769487Z /github/runner_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2773825Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-dcd3718c\-6c29\-42e0\-9d54\-d0bbaf16f84c\.config
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2800134Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.2975571Z Removing credentials config '/home/runner/work/_temp/git-credentials-dcd3718c-6c29-42e0-9d54-d0bbaf16f84c.config'
+dashboard	UNKNOWN STEP	2026-10-24T20:46:27.3087820Z Cleaning up orphan processes

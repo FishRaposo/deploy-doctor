@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      width: 500px; height: 375px; padding: 32px 36px;
+      background: #0b0f14; color: #e8edf2;
+      font: 14px/1.55 system-ui, -apple-system, sans-serif;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    h1 { font-size: 1.1rem; }
+    .tag { color: #96a3b0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    pre {
+      background: #11161d; border: 1px solid #26303b; border-radius: 10px;
+      padding: 12px 14px; margin-top: 10px; overflow: hidden;
+      font: 11.5px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap;
+    }
+    .cls { color: #4f9cf9; font-weight: 600; }
+    footer {
+      border-top: 1px solid #26303b; padding-top: 10px;
+      color: #e0b040; font-size: 0.72rem;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <p class="tag">Evidence — real failed run</p>
+    <h1>llm-gateway CI run 40131233212</h1>
+    <pre>failing step:  docker-build / Run docker build .
+cause class:   <span class="cls">missing_build_tool</span>
+confidence:    high
+evidence:
+  L410: npm error gyp ERR! find Python
+  L411: ... Python is not set from command line
+        or npm configuration
+  L412: ... not set from environment variable PYTHON</pre>
+    <p class="tag" style="margin-top:10px">Real fix: commit aee8c800 — toolchain in the Dockerfile builder stage (PR #13)</p>
+  </div>
+  <footer>Limit: nine real failed-run logs from the owner's repos; evidence is the tool's actual output.</footer>
+</body>
+</html>

@@ -1,0 +1,114 @@
+{
+  "note": "Provenance for every fixture log. 'real' entries were fetched with `gh run view --log` on 2026-11-19 from the owner's public repos under D-081; 'format' entries are small authored excerpts that pin an output format or a class with no retained real log. Real logs were redacted before commit (test credentials -> <redacted>); GitHub-masked secrets appear as ***.",
+  "fetched": "2026-11-19",
+  "logs": {
+    "gha-llm-gateway-40131233212-docker-gyp.log": {
+      "origin": "real",
+      "repo": "FishRaposo/llm-gateway",
+      "run_id": 40131233212,
+      "head_sha": "9c0cc9f8",
+      "workflow": "CI",
+      "run_at": "2026-10-29T16:01:34Z",
+      "expected_class": "missing_build_tool",
+      "case_study": true,
+      "fix_commit": "aee8c800"
+    },
+    "gha-llm-gateway-40131074061-docker-gyp.log": {
+      "origin": "real",
+      "repo": "FishRaposo/llm-gateway",
+      "run_id": 40131074061,
+      "head_sha": "f9e75797",
+      "workflow": "CI",
+      "run_at": "2026-10-24T20:43:33Z",
+      "expected_class": "missing_build_tool"
+    },
+    "gha-llm-gateway-40130564832-module-engine-failures.log": {
+      "origin": "real",
+      "repo": "FishRaposo/llm-gateway",
+      "run_id": 40130564832,
+      "head_sha": "a14aa8d0",
+      "workflow": "CI",
+      "run_at": "2026-10-24T20:36:50Z",
+      "expected_class": "dep_mismatch",
+      "note": "Multi-job failure: lint (eslint-config-next missing), test and docker-build also failed."
+    },
+    "gha-llm-gateway-42517156274-dependabot-depconflict.log": {
+      "origin": "real",
+      "repo": "FishRaposo/llm-gateway",
+      "run_id": 42517156274,
+      "workflow": "Dependabot Updates",
+      "run_at": "2026-11-08T19:51:51Z",
+      "expected_class": "dep_mismatch"
+    },
+    "gha-aria-agent-40907401248-tsc-error.log": {
+      "origin": "real",
+      "repo": "FishRaposo/aria-agent",
+      "run_id": 40907401248,
+      "workflow": "CI",
+      "run_at": "2026-10-29T16:01:16Z",
+      "expected_class": "type_lint",
+      "note": "recharts 2->3 type break: error TS2322; 'Failed to type check.'"
+    },
+    "gha-agenttrace-42471898310-e2e-test-failure.log": {
+      "origin": "real",
+      "repo": "FishRaposo/agenttrace",
+      "run_id": 42471898310,
+      "head_sha": "a4aa1c4f",
+      "workflow": "CI",
+      "run_at": "2026-11-08T10:33:03Z",
+      "expected_class": "test_failure"
+    },
+    "gha-evalforge-40917370319-vitest-eval-failures.log": {
+      "origin": "real",
+      "repo": "FishRaposo/evalforge",
+      "run_id": 40917370319,
+      "workflow": "AI Evaluation CI",
+      "run_at": "2026-10-29T17:01:57Z",
+      "expected_class": "test_failure"
+    },
+    "gha-entrega-clara-42531873292-vitest-parse.log": {
+      "origin": "real",
+      "repo": "FishRaposo/entrega-clara",
+      "run_id": 42531873292,
+      "workflow": "CI",
+      "run_at": "2026-11-08T22:46:00Z",
+      "expected_class": "test_failure"
+    },
+    "gha-policydesk-40636947697-pytest-failures.log": {
+      "origin": "real",
+      "repo": "FishRaposo/policydesk",
+      "run_id": 40636947697,
+      "run_at": "2026-10-28T05:15:00Z",
+      "expected_class": "test_failure"
+    },
+    "gha-wcp-43038794387-apt-fetch-failure.log": {
+      "origin": "real",
+      "repo": "FishRaposo/WCP-Compliance-Agent-V5",
+      "run_id": 43038794387,
+      "workflow": "CI",
+      "run_at": "2026-11-11T14:28:00Z",
+      "expected_class": "build_fetch",
+      "redaction": "POSTGRES_PASSWORD test value replaced with <redacted>"
+    },
+    "fmt-gha-missing-env-var.log": {
+      "origin": "format",
+      "expected_class": "missing_env_var",
+      "note": "Authored excerpt pinning the missing-env-var signature; no retained real log for this class yet."
+    },
+    "fmt-gha-oom-timeout.log": {
+      "origin": "format",
+      "expected_class": "oom_timeout",
+      "note": "Authored excerpt pinning the OOM/timeout signature; no retained real log for this class yet."
+    },
+    "fmt-vercel-tsc-error.log": {
+      "origin": "format",
+      "expected_class": "type_lint",
+      "note": "Authored excerpt in the Vercel build-log shape; platform parser fixture, not real-run evidence."
+    },
+    "fmt-unknown.log": {
+      "origin": "format",
+      "expected_class": "unknown",
+      "note": "Authored excerpt matching no rule; exercises the honest-unknown path."
+    }
+  }
+}

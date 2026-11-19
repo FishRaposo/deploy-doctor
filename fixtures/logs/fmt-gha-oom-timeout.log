@@ -1,0 +1,10 @@
+test	Run unit tests	2026-11-19T11:00:01.0000000Z ##[group]Run npm run unit
+test	Run unit tests	2026-11-19T11:00:01.1000000Z npm run unit
+test	Run unit tests	2026-11-19T11:00:01.2000000Z ##[endgroup]
+test	Run unit tests	2026-11-19T11:00:04.0000000Z
+test	Run unit tests	2026-11-19T11:00:04.1000000Z <--- Last few GCs --->
+test	Run unit tests	2026-11-19T11:00:04.2000000Z
+test	Run unit tests	2026-11-19T11:00:04.3000000Z FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+test	Run unit tests	2026-11-19T11:00:04.4000000Z  1: 0xdeadbeef node::Abort()
+test	Run unit tests	2026-11-19T11:00:04.5000000Z ##[error]Process completed with exit code 1.
+test	Post job cleanup	2026-11-19T11:00:05.0000000Z Cleaning up orphan processes

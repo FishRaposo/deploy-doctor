@@ -1,0 +1,26 @@
+name: Deploy Doctor
+description: >-
+  Read a failed build/deploy log and write the diagnosis (failing step,
+  cause class, evidence, where to look) to the job summary.
+  Read-only: never edits code, never redeploys, never uploads the log.
+inputs:
+  log-path:
+    description: Path to a saved build/deploy log in the workspace.
+    required: true
+  format:
+    description: Output format appended to GITHUB_STEP_SUMMARY (github-summary) or printed (text, json).
+    required: false
+    default: github-summary
+runs:
+  using: composite
+  steps:
+    - name: Diagnose the saved log
+      shell: bash
+      env:
+        PYTHONPATH: ${{ github.action_path }}
+      run: |
+        if [ "${{ inputs.format }}" = "github-summary" ]; then
+          python -m deploy_doctor "${{ inputs.log-path }}" --format github-summary >> "$GITHUB_STEP_SUMMARY"
+        else
+          python -m deploy_doctor "${{ inputs.log-path }}" --format "${{ inputs.format }}"
+        fi

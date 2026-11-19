@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      width: 500px; height: 375px; padding: 32px 36px;
+      background: #0b0f14; color: #e8edf2;
+      font: 14px/1.55 system-ui, -apple-system, sans-serif;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    h1 { font-size: 1.1rem; }
+    .tag { color: #96a3b0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    pre {
+      background: #11161d; border: 1px solid #26303b; border-radius: 10px;
+      padding: 12px 14px; margin-top: 10px; overflow: hidden;
+      font: 11.5px/1.6 ui-monospace, Consolas, monospace; white-space: pre-wrap; color: #a5f3fc;
+    }
+    footer {
+      border-top: 1px solid #26303b; padding-top: 10px;
+      color: #e0b040; font-size: 0.72rem;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <p class="tag">Instrument — how it is verified</p>
+    <h1>One command, no infra</h1>
+    <pre>$ python scripts/verify.py
+--- unittest: python -m unittest discover -s tests -v
+Ran 19 tests ... OK
+PASS unittest
+verify: PASS (1/1)</pre>
+    <p class="tag" style="margin-top:10px">Python 3.11+ stdlib only · no keys, no network, no Docker</p>
+  </div>
+  <footer>Limit: fixture tests pin classes on saved logs; CI repeats them on every push.</footer>
+</body>
+</html>

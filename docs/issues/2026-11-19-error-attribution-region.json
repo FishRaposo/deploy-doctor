@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-19-error-attribution-region",
+  "repo": "deploy-doctor",
+  "title": "analyzer picks the wrong failing step and truncates the error region",
+  "kind": "bug",
+  "found_date": "2026-11-19",
+  "found_by": "agent",
+  "symptom": "Three real fixture logs misdiagnose: agenttrace 42471898310 reports unknown on a `mkdir`/echo step instead of the playwright failure (an `echo \"collector failed to start\"` line contains the word 'failed'); llm-gateway 40130564832 reports unknown on the lint step because ERR_MODULE_NOT_FOUND is not an error signature, so the region collapses to the closing ##[error] line; dependabot 42517156274 reports unknown because the error JSON block precedes the ##[error] line.",
+  "reproduce": ["python -m deploy_doctor fixtures/logs/gha-agenttrace-42471898310-e2e-test-failure.log", "python -m deploy_doctor fixtures/logs/gha-llm-gateway-40130564832-module-engine-failures.log", "python -m deploy_doctor fixtures/logs/gha-llm-gateway-42517156274-dependabot-depconflict.log"],
+  "expected": "agenttrace -> test_failure on the playwright step; llm-gateway 40130564832 -> dep_mismatch on lint; dependabot -> dep_mismatch.",
+  "failing_revision": null,
+  "fix_commit": null,
+  "regression_test": "tests/test_fixtures.py expected-class assertions for the three logs",
+  "root_cause": "One loose error predicate serves two jobs: deciding which step failed (where 'echo ... failed ...' text is a false positive) and bounding the evidence region from the first error line (where the real error lines precede the ##[error] marker).",
+  "status": "open",
+  "bench_candidate": "yes",
+  "bench_note": "Bounded fix in parsers/analyzer; fixture tests decide pass/fail; real logs already committed.",
+  "publishable": true,
+  "notes": "Found by running the analyzer against all committed real fixtures — the harness caught it before any external claim."
+}
