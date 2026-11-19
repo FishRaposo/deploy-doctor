@@ -2,11 +2,14 @@
   "id": "2026-11-19-readme-no-proof-image",
   "repo": "deploy-doctor",
   "title": "README first screen has no image while the Pages demo is unpublished",
-  "kind": "doc-gap",
+  "kind": "docs",
   "found_date": "2026-11-19",
-  "found_by": "review-a-fresh-clone-audit",
+  "found_by": "review",
   "symptom": "Portfolio proof requires an image in the README or a live demo; Pages deploy is an owner action not yet done, so the README is the only 'something to look at' surface and carries no image.",
-  "reproduce": "grep -c 'png' README.md  # 0",
+  "reproduce": [
+    "cd deploy-doctor",
+    "grep -c 'png' README.md  # 0 before the fix"
+  ],
   "expected": "README embeds the cover card (docs/images/portfolio/cover.png, 1000x750) on the first screen.",
   "failing_revision": "83737e1",
   "fix_commit": "f89d3a3",
