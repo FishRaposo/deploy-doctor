@@ -6,13 +6,15 @@
   "found_date": "2026-11-19",
   "found_by": "agent",
   "symptom": "fixtures/logs/gha-wcp-43038794387-apt-fetch-failure.log parses through the generic fallback — failing step reports '(log) / (output)' instead of the 'Chromium portfolio smoke' job. The file has a UTF-8 BOM inside the tab-separated timestamp field (\\ufeff2026-11-11T...).",
-  "reproduce": ["python -m deploy_doctor fixtures/logs/gha-wcp-43038794387-apt-fetch-failure.log"],
+  "reproduce": [
+    "python -m deploy_doctor fixtures/logs/gha-wcp-43038794387-apt-fetch-failure.log"
+  ],
   "expected": "platform github-actions, job 'Chromium portfolio smoke', build_fetch diagnosis (already correct cause class by accident of the generic path).",
   "failing_revision": null,
-  "fix_commit": null,
+  "fix_commit": "6e01795",
   "regression_test": "tests/test_parsers.py asserts the WCP fixture yields platform github-actions and a real job name",
   "root_cause": "strip_ansi removes ANSI escapes but the BOM is stripped only at line start; the BOM lands mid-line inside a tab field, so the 3-column parse misses every line.",
-  "status": "open",
+  "status": "fixed",
   "bench_candidate": "no",
   "bench_note": "Small normalization bug; fix is a one-line normalization change.",
   "publishable": false,
