@@ -2,6 +2,8 @@
 
 Reads a failed GitHub Actions or Vercel build log and reports the **failing step**, the **cause class**, the **evidence lines** and **where to look**. A CLI and a GitHub Action; it explains — it never edits code or redeploys.
 
+![Deploy Doctor — diagnosis of a real failed CI run](docs/images/portfolio/cover.png)
+
 ## 30 seconds
 
 ```sh
