@@ -51,6 +51,12 @@ Verify everything: `python scripts/verify.py`
 - GitHub Actions and Vercel logs; Next.js and Python/FastAPI signals. Other platforms may parse but are not promised.
 - It explains a failure; the fix is still yours.
 
+## Part of the stack
+
+[Client Portal](https://github.com/FishRaposo/client-portal) · [Docs Answer](https://github.com/FishRaposo/docs-answer) · [Rescue Scanner](https://github.com/FishRaposo/rescue-scanner) · [Triage Agent](https://github.com/FishRaposo/triage-agent) · [Fix Bench](https://github.com/FishRaposo/fix-bench)
+
+Two flagships and four supporting pieces. Client Portal and Docs Answer carry the deepest work; Deploy Doctor explains the build failure before Rescue Scanner audits the app, Triage Agent is the approval-gated workflow, and Fix Bench turns each real defect into a scored task.
+
 ## License
 
 MIT. Portfolio piece by Vinícius Raposo — see `docs/CASE_STUDY.md` for the real failure it explains.
