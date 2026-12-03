@@ -74,3 +74,6 @@ Two flagships and four supporting pieces. Client Portal and Docs Answer carry th
 ## License
 
 MIT © Vinícius Raposo — see `docs/CASE_STUDY.md` for the real failure it explains.
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
