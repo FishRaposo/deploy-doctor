@@ -1,5 +1,19 @@
 # Deploy Doctor
 
+**Reads a failed build log and names the cause, not the symptom.**
+
+A CI failure is four thousand lines of output with one line that matters. Deploy Doctor reads the log, classifies the failure and prints the line that caused it — so the fix starts in seconds instead of after a scroll.
+
+[**Live demo**](https://fishraposo.github.io/deploy-doctor/)
+
+## What you get
+
+- Cause classes for dependency, environment, build and runtime failures
+- The exact evidence line behind the diagnosis
+- Exit code you can gate a pipeline on, and a JSON mode for tooling
+- Runs offline: no network, no credentials
+
+---
 Reads a failed GitHub Actions or Vercel build log and reports the **failing step**, the **cause class**, the **evidence lines** and **where to look**. A CLI and a GitHub Action; it explains — it never edits code or redeploys.
 
 ![Deploy Doctor — diagnosis of a real failed CI run](docs/images/portfolio/cover.png)
